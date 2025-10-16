@@ -1,0 +1,296 @@
+{
+  "username": "{{ name }}, {{ age }}",
+  "how_people_see_me": "How do people see me?",
+  "moderation": "Your profile is currently under moderation",
+  "recheck": "Your profile did not pass moderation",
+  "banned": "Your profile has been banned",
+  "ready_to_meet": "Ready to meet",
+  "likes": "Likes",
+  "top_place": "Top",
+  "no_visits": "No one has visited your profile yet",
+  "my_guests": "My guests",
+  "all": "All",
+  "my_contacts": "My contacts",
+  "contacts_description": "Here we store all your contacts",
+  "subscription": "Subscription",
+  "subscription_until": "Valid until {{ date }}",
+  "button_save": "Save",
+  "verification_0": "Verify Identity",
+  "verification_1": "We are verifying your photo...",
+  "on_moderation": "Under Moderation",
+  "services": "Services",
+  "challenges": "Gaming activities",
+  "challenges_description": "Complete challenges or try your luck in a roulette",
+  "to_shop": "Shop",
+  "confidence_rating": "{{ rating }}%",
+  "place_in_global_top": "{{ place }}",
+  "place_in_local_top": "Place in the city {{ city }}: {{ place }}",
+  "has_changed": "(Changed)",
+  "pisces": "Pisces",
+  "gemini": "Gemini",
+  "sagittarius": "Sagittarius",
+  "virgo": "Virgo",
+  "taurus": "Taurus",
+  "capricorn": "Capricorn",
+  "scorpio": "Scorpio",
+  "leo": "Leo",
+  "libra": "Libra",
+  "aquarius": "Aquarius",
+  "aries": "Aries",
+  "cancer": "Cancer",
+  "toasts": {
+    "moderation_title": "Great!",
+    "moderation_description": "Your profile has been submitted for moderation",
+    "success_title": "Great!",
+    "success_description": "Your profile has been updated successfully",
+    "error_title": "Error",
+    "error_description": "Something went wrong!",
+    "invalid_data_title": "Error",
+    "invalid_data_description": "Invalid or incomplete data provided"
+  },
+  "manage": {
+    "delete_profile": "Delete Account",
+    "account_turn_on": "Turn on account",
+    "account_turn_off": "Turn off account",
+    "unavailable_account_title": "Unavailable action",
+    "unavailable_account_description": "Access is closed. Call to support",
+    "unresolved_cause_title": "Unavailable action",
+    "unresolved_cause_description": "You have a problem with moderation",
+    "on_account_title": "Questionnaire included!",
+    "on_account_description": "Your profile is enabled, now other users can see you"
+  },
+  "edit_photos": {
+    "title": "My Photos",
+    "note": "*Main photo is the first slot",
+    "update_success_title": "Great!",
+    "update_success_description": "Photo updated",
+    "update_error_title": "Invalid Photo",
+    "update_error_default_description": "The photo must clearly show what you look like",
+    "update_button": "Update Photo",
+    "upload_button": "Upload Photo",
+    "editing_disabled": "Photo editing is unavailable while your profile is under moderation"
+  },
+  "photos": {
+    "close_update_profile": {
+      "title": "Your changes have not been saved",
+      "description": "You have unsaved changes on this page",
+      "button_cancel": "Stay",
+      "button_confirm": "Get out"
+    },
+    "title": "Edit Photo",
+    "button_save": "Save",
+    "confirmation": "Are you sure you want to delete the photo?",
+    "button_cancel": "Cancel",
+    "button_confirm": "Confirm"
+  },
+  "placeholders": {
+    "default": "Not specified",
+    "instagram": "@instagram",
+    "about": "Tell a little about yourself",
+    "accommodation": "Your accommodation",
+    "income": "Your income",
+    "interests": "What are your hobbies"
+  },
+  "labels": {
+    "personal_info": "Personal Info",
+    "moderation_status": "Moderation",
+    "name": "Name",
+    "age": "Age",
+    "gender": "Gender",
+    "male": "Male",
+    "female": "Female",
+    "about": "About",
+    "zodiac_sign": "Zodiac Sign",
+    "instagram": "Instagram",
+    "city": "City",
+    "district": "District",
+    "physical_info": "Physical Info",
+    "weight": "Weight",
+    "growth": "Height",
+    "height": "Height",
+    "social_status": "Social Status & Income",
+    "income": "Income",
+    "accommodation": "Accommodation",
+    "social_role": "Social Role",
+    "goals_and_interests": "Goals & Interests",
+    "kids": "Children",
+    "goals": "Goals",
+    "wishes": "Wishes",
+    "places": "Favorite Places",
+    "religion": "Religion"
+  },
+  "success": {
+    "title": "The {{ name }} field was successfully changed",
+    "description": "You can continue editing your profile or go to other sections"
+  },
+  "errors": {
+    "permissions_declined": {
+      "title": "Failed to open gallery!",
+      "description": "We might be missing permissions"
+    },
+    "moderating_fields": {
+      "title": "Profile under moderation",
+      "description": "You cannot change this information right now"
+    },
+    "photos_moderating": {
+      "title": "This photo cannot be changed yet",
+      "description": "Photos or your profile are under moderation"
+    }
+  },
+  "modals": {
+    "update_profile": {
+      "title": "Profile Update",
+      "description": "Are you sure you want to save the changed profile data?",
+      "button_save": "Save",
+      "button_discard": "Discard"
+    },
+    "ready_to_meet": {
+      "ready": "Ready to meet",
+      "confirmed_ready": "Confirmed{{suffix}} readiness to meet now",
+      "profile_ready_description": "When 'Ready to meet' is enabled, users will see this on your profile",
+      "continue_search": "Continue searching"
+    },
+    "likes": {
+      "title": "Likes",
+      "allTime": "All time",
+      "week": "This week",
+      "emotions": "Emotions",
+      "button": "See who liked you"
+    },
+    "edit": {
+      "title": "{{ label }}",
+      "button_save": "Edit",
+      "button_discard": "Discard",
+      "button_cancel": "Cancel",
+      "is_moderation_field": "This field is subject to moderation. After changing it, you will be able to confirm submission",
+      "labels": {
+        "name": "Name",
+        "age": "Age",
+        "gender": "Gender",
+        "male": "Male",
+        "female": "Female",
+        "about": "About",
+        "zodiac_sign": "Zodiac Sign",
+        "instagram": "Instagram",
+        "district": "District",
+        "weight": "Weight",
+        "height": "Height",
+        "income": "Income",
+        "interests": "Interests",
+        "counter": "{{ selected }} out of {{ limit }}",
+        "accommodation": "Accommodation",
+        "kids": "Children",
+        "religion": "Religion",
+        "goals": "Goals",
+        "wishes": "Wishes"
+      },
+      "placeholders": {
+        "name": "Enter your name",
+        "age": "Enter your age",
+        "gender": "Gender",
+        "about": "Tell about yourself",
+        "zodiac_sign": "Zodiac Sign",
+        "instagram": "Enter your Instagram",
+        "district": "Specify your district",
+        "weight": "Enter your weight",
+        "growth": "Enter your height"
+      },
+      "descriptions": {
+        "wishes": "You can choose up to three wishes",
+        "goals": "You can choose up to two goals"
+      },
+      "errors": {
+        "name": {
+          "too_short": "The name must be at least 2 letters",
+          "too_long": "The name must be no more than 20 letters",
+          "not_cyrillic": "The name must consist of Cyrillic letters"
+        },
+        "age": {
+          "too_young": "The minimum age to use the service is 18 years",
+          "too_old": "Too old"
+        },
+        "about": {
+          "too_short": "At least 8 characters",
+          "too_long": "No more than 150 characters"
+        },
+        "growth": {
+          "incorrect_growth": "Incorrect height"
+        },
+        "weight": {
+          "incorrect_weight": "Incorrect weight"
+        },
+        "goals": {
+          "required": "Select at least 1 goal"
+        },
+        "wishes": {
+          "required": "Select at least 1 wish"
+        },
+        "required": "Field required",
+        "radio_required": "You must select one of the options"
+      }
+    },
+    "verification": {
+      "title": "Verification",
+      "description": "To complete verification, you need to send a video like the one below:",
+      "instruction": "Upload your photo where your face and thumbs-up are visible:",
+      "button_cancel": "Cancel",
+      "button_send": "Send",
+      "errors": {
+        "permissions_declined": {
+          "title": "Failed to open gallery!",
+          "description": "We might be missing permissions"
+        }
+      }
+    },
+    "black_list": {
+      "toast_success_title": "User unblocked",
+      "toast_success_description": "Now they will be able to view your profile or write messages to you",
+      "toast_fail_title": "Error",
+      "toast_fail_description": "Failed to unblock user",
+      "blocks": {
+        "description": "Blocked users will be here",
+        "empty_list": "You didn't block anyone"
+      }
+    },
+    "likes_info": {
+      "title": "Likes",
+      "likes_in_city": "Number of likes in the city {{ city }}: {{ likes }}",
+      "likes_overall": "Total number of likes: {{ likes }}",
+      "button_close": "Close",
+      "button_to_likes": "Go to Likes"
+    },
+    "top_info": {
+      "title": "Top Place",
+      "place_in_local_top": "Your place in the profiles of {{ city }}: {{ place }}",
+      "place_in_global_top": "Global top",
+      "button_close": "Close",
+      "button_to_best_people": "Top Profiles"
+    },
+    "rating_info": {
+      "title": "Trust Rating",
+      "rating": "Your trust rating: {{ rating }}%",
+      "description": "The higher the trust rating, the more users will pay attention to your profile. The rating also affects access to certain features.",
+      "how_rating_is_calculated": "The rating depends on:",
+      "rating_descriptions": {
+        "photo": "+25% – add a photo/video to the profile",
+        "verified_profile": "+25% – verify your profile",
+        "additional_photos": "+10% – add additional photos",
+        "instagram": "+5% – add Instagram",
+        "friends_invited": "+5% – invite 2 friends to the service",
+        "likes": "+5% – get 10 likes from users",
+        "description": "+5% – add a description to the profile",
+        "goals_or_wishes": "+5% – share your wishes or goals",
+        "weight_or_growth": "+5% – specify your height or weight in your profile",
+        "real_name": "+5% – provide your real name",
+        "other": "+5% – fill in the fields from \"Other\" - zodiac sign, income, children, accommodation"
+      },
+      "button_close": "Close"
+    },
+    "on_moderation": {
+      "title": "Profile Under Moderation",
+      "description": "Once the moderation is complete, you will receive a notification and access to your profile will be opened. Please wait.",
+      "suggestion": "While you wait, you can check out popular questions and answers.",
+      "button_to_QA": "Go to Q/A"
+    }
+  }
+}

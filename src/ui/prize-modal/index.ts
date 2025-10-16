@@ -1,0 +1,1 @@
+export { PrizeModal } from './ui';

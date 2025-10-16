@@ -1,0 +1,223 @@
+export const profileT = {
+  username: '{{ name }}, {{ age }}',
+  button_save: 'Сохранить',
+  verification_0: 'Подтвердить личность',
+  verification_1: 'Проверяем подтверждение личности...',
+  on_moderation: 'Идет модерация',
+  confidence_rating: '{{ rating }}%',
+  place_in_global_top: ' {{ place }}',
+  place_in_local_top: 'Место в городе  {{ city }}: {{ place }}',
+  has_changed: '(Изменено)',
+  pisces: 'Рыбы',
+  gemini: 'Близнецы',
+  sagittarius: 'Стрелец',
+  virgo: 'Дева',
+  taurus: 'Телец',
+  capricorn: 'Козерог',
+  scorpio: 'Скорпион',
+  leo: 'Лев',
+  libra: 'Весы',
+  aquarius: 'Водолей',
+  aries: 'Овен',
+  cancer: 'Рак',
+  photos: {
+    close_update_profile: {
+      title: 'У тебя есть несохраненные фотографии',
+      description:
+        'Ты изменил фотографии своей анкеты, но не сохранил их.\nУверен, что хочешь выйти?',
+      button_cancel: 'Остаться',
+      button_confirm: 'Выйти',
+    },
+    title: 'Изменить фото',
+    button_save: 'Сохранить',
+    confirmation: 'Ты уверен, что хочешь удалить фото?',
+    button_cancel: 'Отмена',
+    button_confirm: 'Подтвердить',
+  },
+  placeholders: {
+    default: 'Не указано',
+    instagram: '@instagram',
+    about: 'Расскажите немного о себе',
+  },
+  labels: {
+    personal_info: 'Персональные данные',
+    moderation_status: 'Проверка',
+    name: 'Имя',
+    age: 'Возраст',
+    gender: 'Пол',
+    male: 'Мужской',
+    female: 'Женский',
+    about: 'О себе',
+    zodiac_sign: 'Знак зодиака',
+    instagram: 'Instagram',
+    city: 'Город',
+    district: 'Район',
+    physical_info: 'Физические характеристики',
+    weight: 'Вес',
+    growth: 'Рост',
+    social_status: 'Статус и доход',
+    income: 'Доход',
+    accommodation: 'Условия проживания',
+    social_role: 'Роль в обществе',
+    goals_and_interests: 'Цели и интересы',
+    kids: 'Дети',
+    goals: 'Цели',
+    wishes: 'Желания',
+    places: 'Любимые места',
+  },
+  success: {
+    title: 'Поле {{ name }} успешно изменено',
+    description:
+      'Ты можешь редактировать профиль дальше или перейти в другие разделы',
+  },
+  errors: {
+    permissions_declined: {
+      title: 'Не удалось открыть галлерею!',
+      description: 'Возможно нам не хватает прав',
+    },
+    moderating_fields: {
+      title: 'Анкета на модерации',
+      description: 'Сейчас ты не можешь изменить эту информацию',
+    },
+    photos_moderating: {
+      title: 'Данное фото пока нельзя изменять',
+      description: 'Фотографии или ваша анкета находятся на модерации',
+    },
+  },
+  modals: {
+    update_profile: {
+      title: 'Обновление данных',
+      description:
+        'Ты уверен, что хочешь сохранить изменённые данные в профиле?',
+      button_save: 'Сохранить',
+      button_discard: 'Сбросить данные',
+    },
+    edit: {
+      title: '{{ label }}',
+      button_save: 'Изменить',
+      button_discard: 'Сбросить',
+      button_cancel: 'Отменить',
+      is_moderation_field:
+        'Это поле подлежит модерации. После его изменения ты сможешь подтвердить отправку',
+      labels: {
+        name: 'Имя',
+        age: 'Возраст',
+        gender: 'Пол',
+        about: 'О себе',
+        zodiac_sign: 'Знак зодиака',
+        instagram: 'Instagram',
+        district: 'Район',
+        weight: 'Вес',
+        growth: 'Рост',
+        income: 'Доход',
+        accommodation: 'Условия проживания',
+        kids: 'Дети',
+        goals: 'Цели',
+        wishes: 'Желания',
+      },
+      placeholders: {
+        name: 'Введите ваше имя',
+        age: 'Введите ваш возраст',
+        gender: 'Пол',
+        about: 'Расскажите о себе',
+        zodiac_sign: 'Знак зодиака',
+        instagram: 'Введите ваш Instagram',
+        district: 'Укажите ваш район',
+        weight: 'Введите ваш вес',
+        growth: 'Введите ваш рост',
+      },
+      descriptions: {
+        wishes: 'Можно выбрать не более трех желаний',
+        goals: 'Можно выбрать не более двух целей',
+      },
+      errors: {
+        name: {
+          too_short: 'Имя должно содержать минимум 2 буквы',
+          too_long: 'Имя должно содержать не более 20 букв',
+          not_cyrillic: 'Имя должно состоять из букв кириллицы',
+        },
+        age: {
+          too_young: 'Минимальный возраст для пользования сервисом - 18 лет',
+          too_old: 'Слишком большой возраст',
+        },
+        about: {
+          too_short: 'Не менее 8 символов',
+          too_long: 'Не более 150 символов',
+        },
+        growth: {
+          incorrect_growth: 'Некорректный рост',
+        },
+        weight: {
+          incorrect_weight: 'Некорректный вес',
+        },
+        goals: {
+          required: 'Выберите как минимум 1 цель',
+        },
+        wishes: {
+          required: 'Выберите как минимум 1 желание',
+        },
+        required: 'Поле обязательно',
+        radio_required: 'Необходимо выбрать один из вариантов',
+      },
+    },
+    verification: {
+      title: 'Верификация',
+      description:
+        'Для того, чтобы пройти верификацию тебе нужно прислать видео как на примере ниже:',
+      instruction: 'Загрузи свою фотографию, где видно лицо и палец вверх:',
+      button_cancel: 'Отмена',
+      button_send: 'Отправить',
+      errors: {
+        permissions_declined: {
+          title: 'Не удалось открыть галлерею!',
+          description: 'Возможно нам не хватает прав',
+        },
+      },
+    },
+    likes_info: {
+      title: 'Симпатии',
+      likes_in_city: 'Количество лайков в городе {{ city }}:  {{ likes }}',
+      likes_overall: 'Общее количество лайков:  {{ likes }}',
+      button_close: 'Закрыть',
+      button_to_likes: 'В симпатии',
+    },
+    top_info: {
+      title: 'Место в топе',
+      place_in_local_top:
+        'Твое место в анкетах города {{ city }}:  {{ place }}',
+      place_in_global_top: 'Твое место в общем топе:  {{ place }}',
+      button_close: 'Закрыть',
+      button_to_best_people: 'Топ анкет',
+    },
+    rating_info: {
+      title: 'Рейтинг доверия',
+      rating: 'Твой рейтинг доверия: {{ rating }}%',
+      description:
+        'Чем больше рейтинг доверия, тем больше пользователей будут обращать внимание на твою анкету. Также рейтинг влияет на доступ к некоторым функциям.',
+      how_rating_is_calculated: 'Рейтинг зависит от:',
+      rating_descriptions: {
+        photo: '+25% – добавить фотографию/видео в анкету',
+        verified_profile: '+25% – пройти верификацию',
+        additional_photos: '+10% – добавить дополнительные фотографии',
+        instagram: '+5% – добавить Instagram',
+        friends_invited: '+5% – пригласить 2-х друзей в сервис',
+        likes: '+5% – получить 10 лайков от пользователей',
+        description: '+5% – добавить описание к анкете',
+        goals_or_wishes: '+5% – рассказать о своих желаниях или целях',
+        weight_or_growth: '+5% – указать рост или вес к своей анкете',
+        real_name: '+5% – указать своё настоящее имя',
+        other:
+          '+5 % - указать поля из "Прочее" - знак зодиака, доход, дети, условия проживания',
+      },
+      button_close: 'Закрыть',
+    },
+    on_moderation: {
+      title: 'Анкета в процессе модерации',
+      description:
+        'По окончании модерации ты получишь уведомление и откроется доступ к анкете. Пожалуйста, подожди немного',
+      suggestion:
+        'А пока ты ждёшь, можешь ознакомиться с популярными вопросами и ответами на них',
+      button_to_QA: 'Перейти в Q/A',
+    },
+  },
+};

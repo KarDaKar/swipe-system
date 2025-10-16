@@ -1,0 +1,1 @@
+export { SubscriptionAdvantagesSecondary } from './ui';

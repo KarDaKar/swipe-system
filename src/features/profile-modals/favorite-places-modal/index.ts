@@ -1,0 +1,1 @@
+export { FavoritePlacesModal } from './ui';

@@ -1,0 +1,327 @@
+
+html, body {
+    padding: 0;
+    margin: 0;
+    font-family: Gilroy-Regular, sans-serif;
+    min-width: 100vw;
+    max-width: 100vw !important;
+
+    ::-webkit-scrollbar {
+        display: none;
+        width: 0;
+    }
+
+    -webkit-tap-highlight-color: transparent;
+
+}
+
+html * {
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+
+.toast {
+    border-radius: 10px;
+}
+
+.swiper {
+    position: initial !important;
+    max-width: calc(100vw - 16px);
+}
+
+.swiper-modal {
+    position: initial !important;
+    max-width: 100vw;
+}
+
+.swiper-shop {
+    position: initial !important;
+    width: auto;
+
+}
+
+.swiper-slide-shop {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-button-next, .swiper-button-prev {
+    padding: 0px 12px !important;
+    border-radius: 12px !important;
+    background: rgba(0, 0, 0, 0.34) !important;
+    color: white !important;
+    z-index: 12 !important;
+
+}
+
+.swiper-button-next::after, .swiper-button-prev::after {
+    font-size: 22px !important;
+    font-weight: 600;
+}
+
+.swiper-button-disabled {
+    opacity: 0;
+}
+
+.swiper-button-prev {
+    padding: 0px 12px !important;
+    border-radius: 12px !important;
+    background: rgba(0, 0, 0, 0.34) !important;
+    color: white !important;
+}
+
+.swiper-slide {
+    object-fit: cover;
+    background-size: cover;
+    background-position: center;
+}
+
+.swiper-pagination, .swiper-pagination-custom {
+    width: 140px !important;
+    bottom: calc(100svh - 285px) !important;
+    margin: auto;
+    align-self: center;
+    top: 16px !important;
+}
+
+.swiper-pagination-modal {
+    width: 140px !important;
+    bottom: calc(50svh - 16px) !important;
+    margin: auto;
+    align-self: center;
+}
+
+.swiper-pagination-fraction, .swiper-pagination-bullets, .swiper-pagination-bullets {
+    position: relative !important;
+    display: flex;
+    z-index: 4 !important;
+    padding-right: 16px !important;
+    padding-left: 16px !important;
+    justify-content: center;
+    align-items: center;
+    gap: 0px !important;
+    transition: all 250ms ease;
+
+}
+
+
+.swiper-pagination-clickable .swiper-pagination-bullet {
+    opacity: 0.2;
+    height: 4px !important;
+    flex: 1;
+    background: white;
+    border-radius: 10px !important;
+
+    transition: all 250ms ease;
+    @media (min-width: 1024px) {
+        width: 4vw !important;
+    }
+}
+
+
+.shop-pagination {
+    height: 6px;
+    width: 6px;
+    opacity: 0.2;
+    background: white;
+    border-radius: 10px !important;
+    transition: all 250ms ease;
+}
+
+
+.swiper-pagination-bullet-active {
+    height: 6px !important;
+    opacity: 1 !important;
+    background: white !important;
+    border-radius: 10px !important;
+    transition: all 250ms ease;
+}
+
+
+.swipe {
+    position: absolute;
+    z-index: 3;
+
+    @media (min-width: 1024px) {
+        display: flex;
+    }
+}
+
+.hidden {
+    display: none;
+}
+
+.horizontal-slider {
+    width: calc(100vw - 32px);
+    max-width: 600px;
+    height: 50px;
+}
+
+.rate-slider {
+    width: calc(100vw - 44px);
+    border-radius: 50%;
+    max-width: 500px;
+    height: 40px;
+}
+
+.horizontal-slider .example-track {
+    top: 20px;
+    height: 3px;
+}
+
+.rate-slider .rate-track {
+    top: 20px;
+    height: 3px;
+}
+
+.example-track.example-track-0 {
+    background: #8D8D91;
+}
+
+.example-track.example-track-1 {
+    background: #6e50e1;
+}
+
+.example-track.example-track-2 {
+    background: #8D8D91;
+}
+
+.rate-track.rate-track-0 {
+    background: #fff;
+    border-radius: 2px;
+
+
+}
+
+.rate-track.rate-track-1 {
+    background: #fff;
+    border-radius: 2px;
+
+
+}
+
+.rate-track.rate-track-2 {
+    background: #fff;
+    border-radius: 2px;
+
+
+}
+
+.rate-slider .example-thumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 5px;
+    width: 30px;
+    height: 30px;
+    line-height: 38px;
+    border-radius: 50%;
+    font-size: 0.9em;
+    text-align: center;
+    background-color: #6e50e1;
+    cursor: pointer;
+    border: 1px solid transparent;
+    box-sizing: border-box;
+    color: white;
+}
+
+.horizontal-slider .example-thumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 10px;
+    width: 20px;
+    height: 20px;
+    line-height: 38px;
+    border-radius: 50%;
+    font-size: 0.9em;
+    text-align: center;
+    background-color: #6e50e1;
+    cursor: pointer;
+    border: 1px solid #6e50e1;
+    box-sizing: border-box;
+    color: white;
+}
+
+.tads {
+    margin-top: 80px !important;
+
+}
+
+.custom-toast-container {
+    all: unset; /* Kill all inherited styles */
+}
+
+.Toastify__toast {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.Toastify__close-button {
+    display: none !important;
+}
+
+@media (min-width: 1024px) {
+    .swiper {
+        max-width: 100%;
+    }
+
+}
+
+@font-face {
+    font-family: "Unbounded";
+    src: url("/fonts/Unbounded/static/Unbounded-Regular.ttf");
+}
+
+@font-face {
+    font-family: "Gilroy-Regular";
+    src: url("/fonts/Gilroy/Gilroy-Regular.ttf");
+}
+
+@font-face {
+    font-family: "Gilroy-Medium";
+    src: url("/fonts/Gilroy/Gilroy-Medium.ttf");
+}
+
+@font-face {
+    font-family: "Gilroy-Semibold";
+    src: url("/fonts/Gilroy/Gilroy-Semibold.ttf");
+}
+
+@font-face {
+    font-family: "Gilroy-Bold";
+    src: url("/fonts/Gilroy/Gilroy-Bold.ttf");
+}
+
+@font-face {
+    font-family: "Gilroy-Light";
+    src: url("/fonts/Gilroy/Gilroy-Light.ttf");
+}
+
+
+/*@font-face {*/
+/*    font-family: "Gilroy-Regular";*/
+/*    src: url("/fonts/SFPro/SFProText-Regular.ttf");*/
+/*}*/
+
+/*@font-face {*/
+/*    font-family: "Gilroy-Medium";*/
+/*    src: url("/fonts/SFPro/SFProText-Medium.ttf");*/
+/*}*/
+
+/*@font-face {*/
+/*    font-family: "Gilroy-Semibold";*/
+/*    src: url("/fonts/SFPro/SFProText-Semibold.ttf");*/
+/*}*/
+
+/*@font-face {*/
+/*    font-family: "Gilroy-Bold";*/
+/*    src: url("/fonts/SFPro/SFProText-Bold.ttf");*/
+/*}*/
+
+/*@font-face {*/
+/*    font-family: "Gilroy-Light";*/
+/*    src: url("/fonts/SFPro/SFProText-Light.ttf");*/
+/*}*/

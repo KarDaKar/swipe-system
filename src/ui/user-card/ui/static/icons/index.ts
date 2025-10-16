@@ -1,0 +1,9 @@
+export { AddPhotoIcon } from './add-photo-icon';
+export { HeartIcon } from './heart-icon';
+export { RatingIcon } from './rating-icon';
+export { TopIcon } from './top-icon';
+export { CheckIcon } from './check-icon';
+export { ContactsIcon } from './contacts-icon';
+export { EditIcon } from './edit-icon';
+export { InformationIcon } from './information-icon';
+export { LocationIcon } from './location-icon';

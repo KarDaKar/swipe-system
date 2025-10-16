@@ -1,0 +1,11 @@
+<svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <g id="Frame">
+        <g id="Group">
+            <path id="Vector"
+                  d="M12 21.6431C17.0494 21.6431 21.1428 17.5497 21.1428 12.5003C21.1428 7.45082 17.0494 3.35742 12 3.35742C6.95051 3.35742 2.85712 7.45082 2.85712 12.5003C2.85712 17.5497 6.95051 21.6431 12 21.6431Z"
+                  stroke="white" stroke-width="1.52381" stroke-linecap="round" stroke-linejoin="round"/>
+            <path id="Vector_2" d="M8.57141 13.6434L10.8571 15.9291L16.5714 10.2148" stroke="white"
+                  stroke-width="1.52381" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,1 @@
+export { PromotionalCard } from './ui';

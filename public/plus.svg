@@ -1,0 +1,11 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon">
+<path id="Vector" d="M20 31.25V8.75M8.75 20H31.25" stroke="url(#paint0_linear_721_4061)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_721_4061" x1="10.0253" y1="8.75" x2="14.6932" y2="30.5429" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8356D8"/>
+<stop offset="1" stop-color="#6C4FE1"/>
+</linearGradient>
+</defs>
+</svg>

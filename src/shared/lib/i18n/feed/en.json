@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "city": "Nearby",
+    "global": "All",
+    "my": "My"
+  },
+  "empty_my": "You haven't posted any messages yet. Be brave — maybe your soulmate is already here!",
+  "empty_nearby": "There are no nearby messages yet. Be the first to post and get lots of responses!",
+  "reactions": "React",
+  "advertisement": {
+    "title": "Want to be here?",
+    "description": "{{ number }} people will see your message",
+    "button_proceed": "Proceed",
+    "free_usage": "Free ({{ number }})"
+  }
+}

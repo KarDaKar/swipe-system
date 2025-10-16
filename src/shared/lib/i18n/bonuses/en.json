@@ -1,0 +1,247 @@
+{
+  "referral": {
+    "background": {
+      "alt": "Invite friends"
+    },
+    "image": {
+      "alt": "Bonuses"
+    },
+    "friends": {
+      "title": "Friends"
+    },
+    "stepsTitle": "Just three steps",
+    "step1": {
+      "title": "Step 1. Share the link",
+      "description": "Share the link with a friend to get {{reward}}",
+      "reward": {
+        "coins": "700 Soulcoins",
+        "ultra": "an ULTRA subscription"
+      }
+    },
+    "step2": {
+      "title": "Step 2. Friend signs up",
+      "description": "You’ll get 200 Soulcoins when your friend registers"
+    },
+    "step3": {
+      "title": "Step 3. Earn rewards",
+      "description": {
+        "coins": "When your friend verifies their identity, we’ll give you 500 more Soulcoins",
+        "ultra": "When your friend verifies their identity, you’ll get a <0>ULTRA<1/></0> subscription for 1 day"
+      }
+    },
+    "click_to_copy": "Click on the link to copy to clipboard",
+    "copy": {
+      "success": {
+        "title": "Great!",
+        "description": "Link copied to clipboard"
+      },
+      "error": {
+        "title": "Error!",
+        "description": "Failed to copy the link"
+      }
+    }
+  },
+  "promo": {
+    "copy": {
+      "success": {
+        "title": "Great!",
+        "description": "Link copied to clipboard"
+      },
+      "error": {
+        "title": "Error!",
+        "description": "Failed to copy the link"
+      }
+    },
+    "coinsInstructions": {
+      "title": "Spend coins:",
+      "top": "Promote your profile",
+      "feed": "Write messages in the feed",
+      "contact": "Buy people's contacts",
+      "priority": "Boost profile in search"
+    },
+    "verified_only": "*Only for verified users",
+    "bonusTitle": "Get bonus - {{reward}} soulcoins",
+    "rewardPhotos": "Add more photos to your profile and get {{reward}} soulcoins to your account.",
+    "rewardVerification": "Verify your identity and get {{reward}} soulcoins to your account.",
+    "rewardField": "Fill in the \"{{field}}\" field in your profile and get {{reward}} soulcoins to your account.",
+    "labels": {
+      "name": "Name",
+      "age": "Age",
+      "gender": "Gender",
+      "male": "Male",
+      "female": "Female",
+      "about": "About",
+      "zodiac_sign": "Zodiac Sign",
+      "instagram": "Instagram",
+      "district": "District",
+      "weight": "Weight",
+      "growth": "Height",
+      "income": "Income",
+      "accommodation": "Accommodation",
+      "kids": "Children",
+      "goals": "Goals",
+      "wishes": "Wishes"
+    },
+    "feed": {
+      "title": "Post in feed",
+      "description": "Write a message in the feed and it will be seen by all active service users",
+      "list": {
+        "bigReach": "Get a big reach",
+        "manyReactions": "Get many reactions"
+      }
+    },
+    "feedback": {
+      "title": "Would you recommend our service to your friends?",
+      "modal": {
+        "title": "Help SOUL DATING to become a better place",
+        "description": "Tell us what you like about us, and what we could possibly change to be better",
+        "placeholder": "Your opinion",
+        "send": "Send"
+      }
+    },
+    "priority": {
+      "title": "Boost your profile in search",
+      "description": "Want to be on top, get many reactions and likes? Go ahead!",
+      "list": {
+        "topSearch": "We'll move your profile to the 1st place in search",
+        "bigReach": "Get a big reach",
+        "manyReactions": "Get many reactions"
+      }
+    },
+    "advertisement": {
+      "title": "Advertise your profile",
+      "description": "We'll send your profile to other users, you'll get reactions, rise to the top faster and get new mutual likes",
+      "list": {
+        "topSearch": "You'll reach the top",
+        "manyReactions": "Get many reactions",
+        "bigReach": "Get a big reach",
+        "findSoul": "Find your soulmate"
+      }
+    },
+    "subscription": {
+      "title": "ULTRA Subscription",
+      "description": "We'll send your profile to other users, you'll get reactions, rise to the top faster and get new mutual likes",
+      "list": {
+        "item1": "You'll reach the top",
+        "item2": "Your profile will be seen more often",
+        "item3": "More chances to meet someone"
+      }
+    },
+    "warning": {
+      "title": "Attention",
+      "description": "Be careful! How to avoid scammers:",
+      "details": {
+        "crypto": {
+          "title": "Crypto scam",
+          "description": "If you're offered 'guaranteed profit' in crypto or asked to invest money - it's 99% a scam."
+        },
+        "transfers": {
+          "title": "Transfers before meeting",
+          "description": "Never send money to strangers, even under emotions. Real relationships start with communication, not payments."
+        },
+        "links": {
+          "title": "Suspicious links",
+          "description": "Don't click on strange links and don't enter data on unverified sites."
+        },
+        "profile": {
+          "title": "Suspiciously good profile",
+          "description": "If the profile looks like a model from a magazine but writes in a template way - it might be a bot or scam."
+        }
+      },
+      "warningText": "Our service cares about your safety, but your attentiveness is the main protection!"
+    },
+    "likes": {
+      "title": "View likes for likes"
+    },
+    "referral": {
+      "title": "Get bonuses for friends",
+      "title_subscription": "Get subscription for friends"
+    },
+    "buttons": {
+      "verify": "Verify",
+      "fill": "Fill",
+      "try": "Try",
+      "continue": "Continue",
+      "invite": "Invite friend",
+      "connect": "Connect",
+      "copy": "Click on the link below to copy it to clipboard"
+    }
+  },
+  "challenges": {
+    "challenges_alt": "Challenges",
+    "challenges_header": "Complete challenges and earn rewards!",
+    "challenges_timer_label": "Until challenge reset",
+    "challenges_no_timer": "Without time limits",
+    "sections": {
+      "daily": "Daily",
+      "unique": "Unique"
+    },
+    "daily": "Daily challenges",
+    "unique": "Unique challenges",
+    "button_collect": "Collect",
+    "button_collected": "Collected",
+    "button_reward": "Reward",
+    "reward_coins": "{{ reward }} soulcoins",
+    "reward_days": "{{count}} day",
+    "amount": "{{amount}} more",
+    "reward_days_plural": "{{count}} days",
+    "reward_like": "{{count}} like",
+    "reward_like_plural": "{{count}} likes",
+    "button_to": "Go to",
+    "progress": "{{ progress }}/{{ required }}",
+    "reward_information": {
+      "title": "Reward",
+      "go_to_task": "Go to task!",
+      "money_prize": "{{count}}",
+      "money_prize_plural": "{{count}}",
+      "coins": "{{count}} soulcoins",
+      "money_description": "Complete this challenge and get {{reward}} on your balance",
+      "likes_prize": "{{count}} ",
+      "likes_prize_plural": "{{count}}",
+      "likes_description": "Complete this challenge and open {{reward}} likes for free",
+      "vip_prize": "{{count}} day",
+      "vip_prize_plural": "{{count}} days",
+      "vip_description": "Get VIP access for {{reward}} after completing the challenge",
+      "ultra_prize": "{{count}} day",
+      "ultra_prize_plural": "{{count}} days",
+      "ultra_description": "Enjoy ULTRA privileges for {{reward}} after this task",
+      "telegram_prize": "{{count}} Telegram contact",
+      "telegram_prize_plural": "{{count}} Telegram contacts",
+      "telegram_description": "Get {{reward}} telegram contact"
+    }
+  },
+  "gaming_activities": {
+    "roulette": {
+      "title": "Roulette",
+      "description": "Try your luck and win"
+    },
+    "challenges": {
+      "title": "Challenges",
+      "description": "Complete and collect reward"
+    },
+    "prize": {
+      "title": "Награда",
+      "coins_prize": "{{count}}",
+      "coins_prize_plural": "{{count}}",
+      "coins_prize_0": "{{count}}",
+      "coins": "{{count}} душкоинов",
+      "coins_description": "Мы зачислили {{reward}} душкоинов на свой счёт",
+      "likes_view_prize": "Мы зачислили тебе {{count}} просмотр лайка",
+      "likes_view_prize_plural": "Мы зачислили тебе {{count}} просмотров лайка",
+      "likes_view_prize_0": "{{count}}",
+      "likes_view_description": "Заверши задание и получи {{reward}} просмотр лайка",
+      "vip_sub_prize": "{{count}} день",
+      "vip_sub_prize_plural": "{{count}} дня",
+      "vip_sub_prize_0": "{{count}} дней",
+      "vip_sub_description": "Получи VIP-доступ на {{reward}} после выполнения",
+      "ultra_sub_prize": "{{count}} день",
+      "ultra_sub_prize_plural": "{{count}} дня",
+      "ultra_sub_prize_0": "{{count}} дней",
+      "ultra_sub_description": "Пользуйся ULTRA после выполнения задания",
+      "free_telegram_prize": "{{count}} контакт",
+      "free_telegram_prize_plural": "{{count}} контакта",
+      "free_telegram_prize_0": "{{count}} контактов",
+      "free_telegram_description": "Ты сможешь получить контакты пользователей в Telegram"
+    }
+  }
+}

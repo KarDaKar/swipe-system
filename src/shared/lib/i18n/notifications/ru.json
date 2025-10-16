@@ -1,0 +1,19 @@
+{
+  "title": "Уведомления",
+  "description": "Уведомлений пока нет",
+  "actions": {
+    "matching": "Искать пару"
+  },
+  "date_format": "dd.MM.yyyy",
+  "sections": {
+    "all": "Все уведомления",
+    "likes": "Симпатии"
+  },
+  "types": {
+    "new_like": "Новый лайк!",
+    "mutual_likes": "Взаимная симпатия!",
+    "moderation": "Модерация завершена",
+    "subscription": "Подписка",
+    "limits": "Обновление лимитов"
+  }
+}

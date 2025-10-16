@@ -1,0 +1,1 @@
+export { InvitePeopleModal } from './ui';

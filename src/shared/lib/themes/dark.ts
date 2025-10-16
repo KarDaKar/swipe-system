@@ -1,0 +1,43 @@
+import { DefaultTheme } from 'styled-components';
+
+export const darkTheme: DefaultTheme = {
+  colors: {
+    surfaceBackground: '#131314',
+    surfaceBackgroundSecondary: '#222121',
+    surfaceBackgroundAuxiliary: '#131314',
+    surfaceBackgroundSupporting: '#1d1d1d',
+    surfaceContrast: '#FFFFFF',
+    surfaceStatic: '#FFFFFF',
+    surfaceBrand: '#6e50e1',
+    surfaceBrandSecondary: '#e1dbf9',
+    surfaceBrandLight: '#4D3777',
+    surfaceLight: '#0F0F0F',
+    surfaceInput: '#0F0F0F',
+    surfaceError: '#F53333',
+    surfaceSuccess: '#14DB14',
+    surfaceBackdrop: '#000',
+    surfaceBorder: '#363636',
+    surfaceDisabled: '#363636',
+    surfaceEdge: '#8D8D91',
+    surfaceSkeleton: '#2c2e3a',
+    surfaceHighlight: '#1e2029',
+    surfaceOnboardingBackground: '#111111',
+    surfaceSegment: '#1E1E1E',
+    surfaceSegmentBackground: '#0F0F0F',
+    surfaceChatBubble: '#221658',
+
+    textMain: '#FFFFFF',
+    textSecondary: '#7E7E7E',
+    textStatic: '#252435',
+    textButton: '#FFFFFF',
+    textBrand: '#6e50e1',
+    textError: '#F53333',
+    textSuccess: '#14DB14',
+  },
+  shadows: {
+    primary: '6px 6px 10px rgba(37, 36, 53, 0.25)',
+    secondary: '0px 0px 10px rgba(37, 36, 53, 0.10)',
+    main: '0px 10px 35px rgba(0, 0, 0, 0.08)',
+    brand: '0px 0px 11.129px  rgba(116, 42, 255, 1)',
+  },
+};

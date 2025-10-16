@@ -1,0 +1,158 @@
+{
+  "full_match": "Full match",
+  "likes_instruction": "How to view likes",
+  "sections": {
+    "chats": "Chats",
+    "new": "New",
+    "contacts": "Contacts",
+    "guests": "Guests",
+    "invites": "Dates",
+    "mutual": "Matches",
+    "unrequited": "Unrequited"
+  },
+  "mutual_emotions": {
+    "title": "Emotion Matches",
+    "description1": "Emotion matches with a person are shown as icons on their card",
+    "description2": "If there's no icon, the emotions didn't match",
+    "checkbox": "Don't show this window again",
+    "button": "Find a soul"
+  },
+  "contacts": {
+    "title": "My Contacts",
+    "empty_list": "No contacts yet",
+    "description": "You don’t have any contacts yet. There are a few ways to get one:",
+    "actions": {
+      "matching": "Find a match",
+      "places": "Explore places",
+      "priority": "Learn about the service",
+      "shop": "Go to shop"
+    },
+    "instructions": [
+      "With soulcoins",
+      "When you both like each other",
+      "Free with a subscription"
+    ]
+  },
+  "companies": {
+    "sections": {
+      "my": "My searches",
+      "other": "Other searches"
+    }
+  },
+  "invites": {
+    "sections": {
+      "me": "I was invited",
+      "i": "I invited"
+    },
+    "lookingForCompany": "Looking for Company",
+    "myDates": "My Dates",
+    "seeAll": "See All",
+    "noCompanies": "No one is looking for company yet",
+    "noDates": "You have no dates yet",
+    "title": "My Dates",
+    "empty_list": "No dates yet",
+    "description": "Find someone special and invite them out — we’ll show here everyone who wants to spend time together.",
+    "actions": {
+      "matching": "Find a match",
+      "places": "Explore places",
+      "priority": "Learn more",
+      "shop": "Go to shop"
+    }
+  },
+  "date_card": {
+    "place_unknown": "an unknown place",
+    "company": {
+      "you_joined": {
+        "male": "You joined {{name}} at {{place}}",
+        "female": "You joined {{name}} at {{place}}"
+      },
+      "they_looking": "{{name}} is looking for company at {{place}}",
+      "they_joined": {
+        "male": "{{name}} joined you at {{place}}",
+        "female": "{{name}} joined you at {{place}}"
+      }
+    },
+    "date": {
+      "they_invited": {
+        "male": "{{name}} is inviting you on a date at {{place}}",
+        "male_accepted": "{{name}} invited you on a date at {{place}}",
+        "female": "{{name}} is inviting you on a date at {{place}}",
+        "female_accepted": "{{name}} invited you on a date at {{place}}"
+      },
+      "you_invited": {
+        "male": "You invited {{name}} on a date at {{place}}",
+        "female": "You invited {{name}} on a date at {{place}}"
+      }
+    }
+  },
+  "new": {
+    "super_like": {
+      "title": "Super Like!",
+      "description": "{{name}} showed interest in you. Will you return the favor?",
+      "button": "View Profile"
+    },
+    "empty_list": "No new likes yet",
+    "description": "Don’t worry — keep exploring or find someone to hang out with in the “Places” section.",
+    "actions": {
+      "matching": "Find a match",
+      "places": "Explore places",
+      "priority": "Learn more",
+      "shop": "Go to shop"
+    }
+  },
+  "guests": {
+    "title": "My guests",
+    "empty_list": "No visitors yet",
+    "description": "No one has checked out your profile just yet — hang tight!",
+    "actions": {
+      "matching": "Find a match",
+      "places": "Explore places",
+      "priority": "Learn about the service",
+      "shop": "Go to shop"
+    }
+  },
+  "mutual": {
+    "empty_list": "No mutual likes yet",
+    "description": "No one's liked you back yet, but you can post a message in the feed — lots of people will see it!",
+    "actions": {
+      "matching": "Find a match",
+      "places": "Explore places",
+      "priority": "Learn more",
+      "shop": "Go to shop"
+    }
+  },
+  "unrequited": {
+    "empty_list": "No likes yet",
+    "description": "Don’t give up — keep searching, or find someone to hang out with in the “Places” section.",
+    "actions": {
+      "matching": "Find a match",
+      "places": "Explore places",
+      "priority": "Learn more",
+      "shop": "Go to shop"
+    }
+  },
+  "view_like_modal": {
+    "title": "View Like",
+    "subtitle": "Check your likes easily",
+    "option": {
+      "single": {
+        "title": "Pay-per-view",
+        "desc": "Pay to open each like"
+      },
+      "vip": {
+        "title": "VIP Subscription",
+        "desc": "Open up to 5 likes per day"
+      },
+      "ultra": {
+        "title": "ULTRA Subscription",
+        "desc": "Unlimited like viewing",
+        "badge": "Best Value!"
+      }
+    },
+    "unit": {
+      "single": "/per like",
+      "week": "/week"
+    },
+    "button": "Subscribe"
+  }
+}

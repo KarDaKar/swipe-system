@@ -1,0 +1,1 @@
+export { PeopleAddedPlaceModal } from './ui';

@@ -1,0 +1,1 @@
+export { PeopleCarousel } from './ui';

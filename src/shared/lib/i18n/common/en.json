@@ -1,0 +1,50 @@
+{
+  "drawer_content": {
+    "shop": "Shop",
+    "payment": "Payment options",
+    "articles": "News",
+    "bonuses": "Bonuses",
+    "settings": "Settings",
+    "support": "Support",
+    "about": "About",
+    "system": "System",
+    "light": "Light theme",
+    "dark": "Dark theme"
+  },
+  "gallery_permissions": {
+    "title": "Gallery Access",
+    "message": "Allow access to the gallery to select images",
+    "button_neutral": "Remind me later",
+    "button_negative": "Cancel",
+    "button_positive": "Allow"
+  },
+  "tab_bar": {
+    "places": "Places",
+    "feed": "Feed",
+    "chats": "Chats",
+    "likes": "Likes",
+    "profile": "Profile",
+    "matching": "People"
+  },
+  "daily": {
+    "title": "Daily Bonus",
+    "description": "Keep coming back each day to collect more rewards!",
+    "today": "Today",
+    "day": "{{count}} day",
+    "lowRatingMessage": "Your trust rating is below 60%. Share more about yourself to unlock the bonus!",
+    "instruction": "Verify your identity to unlock the bonus!",
+    "goToProfile": "Verify",
+    "collectBonus": "Collect Bonus",
+    "collecting": "Collecting...",
+    "toast": {
+      "success": {
+        "title": "Great!",
+        "message": "Bonus has been credited"
+      },
+      "error": {
+        "title": "Error",
+        "message": "Today's bonus has already been collected"
+      }
+    }
+  }
+}

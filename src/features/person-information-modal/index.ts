@@ -1,0 +1,1 @@
+export { PersonInformationModal } from './ui';

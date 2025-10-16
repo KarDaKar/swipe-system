@@ -1,0 +1,12 @@
+export { CancerIcon } from './cancer-icon';
+export { AriesIcon } from './aries-icon';
+export { PiscesIcon } from './pisces-icon';
+export { ScorpioIcon } from './scorpio-icon';
+export { GeminiIcon } from './gemini-icon';
+export { SagittariusIcon } from './sagittarius-icon';
+export { LeoIcon } from './leo-icon';
+export { LibraIcon } from './libra-icon';
+export { TaurusIcon } from './taurus-icon';
+export { AquariusIcon } from './aquarius-icon';
+export { VirgoIcon } from './virgo-icon';
+export { CapricornIcon } from './capricorn-icon';

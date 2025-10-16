@@ -1,0 +1,95 @@
+{
+  "title": "Payment Methods",
+  "cards": {
+    "title": "Your Cards",
+    "button_add_card": "Add Card",
+    "history": "Payment History"
+  },
+  "subscriptions": {
+    "title": "Your Subscriptions",
+    "other": "Other Subscriptions",
+    "debt_soon": "Don't forget to pay off your debt",
+    "debt_term": "Subscription {{ subscription }}. Due by {{ date }}",
+    "date_format": "MM.dd.yyyy",
+    "button_pause": "Pause",
+    "button_pay_debt": "Pay Debt",
+    "next_payment": "until {{ date }}",
+    "no_subscriptions": "No active subscriptions",
+    "description": "You can change this!",
+    "button_to_shop": "Go to Shop"
+  },
+  "modals": {
+    "remove_card": {
+      "title": "Unlink Card",
+      "description": "Are you sure you want to unlink the card?\nSubscriptions made through the app will be canceled",
+      "button_cancel": "Close",
+      "button_confirm": "I'm sure"
+    },
+    "payment_options": {
+      "title": "Payment Methods",
+      "price_label": "Price - <0>{{ price }}</0>",
+      "cards_title": "Your Cards",
+      "d_coin_title": "Soulcoins",
+      "balance": "Your Balance",
+      "deposit_balance": "Deposit Balance",
+      "button_confirm_payment": "Pay {{ price }} ",
+      "agreement": "By paying for the service, you fully accept <0>its terms of service</0> and agree to recurring payments"
+    },
+    "add_card": {
+      "title": "Add New Card",
+      "placeholder_owner": "Cardholder",
+      "placeholder_card": "Card Number",
+      "placeholder_term": "MM/YY",
+      "placeholder_ccv": "CVV",
+      "button_save": "Save Card",
+      "error": "Field entered incorrectly",
+      "success": {
+        "title": "Card Added Successfully",
+        "description": "You can now use it for instant purchases within the app",
+        "button": "Awesome!"
+      }
+    },
+    "payment_process": {
+      "pending": {
+        "title": "Payment Processing",
+        "description": "Please wait"
+      },
+      "success": {
+        "title": "Thank you for your purchase!",
+        "description": "Payment was successful"
+      },
+      "fail": {
+        "title": "Payment Error",
+        "description": "Oops... Something went wrong"
+      },
+      "button_to_main": "Close",
+      "button_try_again": "Try Again",
+      "text_to_main": "Return to Main Menu"
+    },
+    "pause_subscription": {
+      "title": "Are you sure you want to pause your subscription?",
+      "description": "If you pause your subscription, it will be canceled immediately. Are you sure you want to do this?",
+      "button_cancel": "Cancel",
+      "button_pause": "Confirm"
+    },
+    "pay_off_debt": {
+      "title": "Pay Off Debt",
+      "description": "Unfortunately, the payment for the subscription <0>{{ subscription }}</0> did not go through :(\nLet's try again",
+      "button_pay": "Pay Debt",
+      "button_cancel": "Cancel Subscription",
+      "errors": {
+        "balance": {
+          "title": "Transaction Failed",
+          "description": "Insufficient funds in your account"
+        }
+      }
+    }
+  },
+  "history": {
+    "title": "Payment History",
+    "card_payment": "Card Payment",
+    "coin_payment": "Coin Payment",
+    "subscription_purchase": "Subscription Purchase",
+    "date_format": "MM.dd.yy"
+  }
+}

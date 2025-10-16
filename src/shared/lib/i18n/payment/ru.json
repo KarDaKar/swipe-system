@@ -1,0 +1,95 @@
+{
+  "title": "Способы оплаты",
+  "cards": {
+    "title": "Твои карты",
+    "button_add_card": "Добавить карту",
+    "history": "История списаний"
+  },
+  "subscriptions": {
+    "title": "Твои подписки",
+    "other": "Другие подписки",
+    "debt_soon": "Не забудь погасить долг",
+    "debt_term": "Подписка {{ subscription }}. Срок {{ date }}",
+    "date_format": "dd.MM.yyy",
+    "button_pause": "Приостановить",
+    "button_pay_debt": "Погасить",
+    "next_payment": "до {{ date }}",
+    "no_subscriptions": "Активных подписок нет",
+    "description": "Ты можешь это изменить!",
+    "button_to_shop": "В магазин"
+  },
+  "modals": {
+    "remove_card": {
+      "title": "Отвязка карты",
+      "description": "Ты уверен, что хочешь отвязать карту?\nОформленные через приложение подписки будут аннулированы",
+      "button_cancel": "Закрыть",
+      "button_confirm": "Уверен"
+    },
+    "payment_options": {
+      "title": "Способы оплаты",
+      "price_label": "Цена - <0>{{ price }}</0>",
+      "cards_title": "Твои карты",
+      "d_coin_title": "Душкоины",
+      "balance": "Ваш баланс",
+      "deposit_balance": "Пополнить баланс",
+      "button_confirm_payment": "Оплатить {{ price }} ",
+      "agreement": "Оплатив услугу, ты в полном объеме принимаешь <0>условия ее предоставления</0> и соглашаешься на рекуррентные платежи"
+    },
+    "add_card": {
+      "title": "Добавить новую карту",
+      "placeholder_owner": "Владелец",
+      "placeholder_card": "Номер карты",
+      "placeholder_term": "ММ/ГГ",
+      "placeholder_ccv": "CVV",
+      "button_save": "Сохранить карту",
+      "error": "Поле заполнено неверно",
+      "success": {
+        "title": "Карта успешно добавлена",
+        "description": "Теперь ты сможешь использовать ее для моментальных покупок внутри приложения",
+        "button": "Класс!"
+      }
+    },
+    "payment_process": {
+      "pending": {
+        "title": "Процесс оплаты",
+        "description": "Подождите, пожалуйста"
+      },
+      "success": {
+        "title": "Благодарим за покупку!",
+        "description": "Платеж прошел успешно"
+      },
+      "fail": {
+        "title": "Произошла ошибка оплаты",
+        "description": "Упс... Что-то пошло не так"
+      },
+      "button_to_main": "Закрыть",
+      "button_try_again": "Повторить попытку",
+      "text_to_main": "Вернуться в главное меню"
+    },
+    "pause_subscription": {
+      "title": "Ты уверен, что хочешь приостановить подписку?",
+      "description": "Если ты приостановишь подписку, то она отключится прямо сейчас. Ты уверен что хочешь сделать это?",
+      "button_cancel": "Отмена",
+      "button_pause": "Подтвердить"
+    },
+    "pay_off_debt": {
+      "title": "Погашение долга",
+      "description": "К сожалению платеж за подписку <0>{{ subscription }}</0> не прошел :(\nДавай попробуем снова",
+      "button_pay": "Погасить долг",
+      "button_cancel": "Отключить",
+      "errors": {
+        "balance": {
+          "title": "Операция не прошла",
+          "description": "Недостаточно средств на счете"
+        }
+      }
+    }
+  },
+  "history": {
+    "title": "История списаний",
+    "card_payment": "Покупка картой",
+    "coin_payment": "Покупка койнами",
+    "subscription_purchase": "Покупка подписки",
+    "date_format": "dd.MM.yy"
+  }
+}

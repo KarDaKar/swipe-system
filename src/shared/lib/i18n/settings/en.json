@@ -1,0 +1,151 @@
+{
+  "title": "Settings",
+  "enable_notifications": "Push Notifications",
+  "disable_profile": "Disable Profile",
+  "limit_age": "Age Restriction",
+  "clear_history": "Clear Viewing History",
+  "app_language": "App Language",
+  "current_language": "Russian",
+  "invisibility_mode": "Invisibility Mode",
+  "button_log_out": "Log Out",
+  "delete_profile": "Delete Account",
+  "account_turn_on": "Turn on account",
+  "account_turn_off": "Turn off account",
+  "unavailable_account_title": "Unavailable action",
+  "unavailable_account_description": "Access is closed. Call to support",
+  "unresolved_cause_title": "Unavailable action",
+  "unresolved_cause_description": "You have a problem with moderation",
+  "on_account_title": "Questionnaire included!",
+  "on_account_description": "Your profile is enabled, now other users can see you",
+  "settings": {
+    "title": "Settings",
+    "manageSubscription": "Manage Subscription",
+    "inviteFriends": "Invite Friends",
+    "invisibleMode": "Invisible Mode",
+    "blackList": "Black list",
+    "clearHistory": "Clear View History"
+  },
+  "titles": {
+    "add_place": "Add Place",
+    "favorite_places": "Favorite Places",
+    "contacts": "Contacts",
+    "guests": "My Guests",
+    "edit_profile": "Edit Profile",
+    "shop": "Shop",
+    "challenges": "Challenges",
+    "roulette": "Roulette",
+    "gaming_screen": "Gaming activities",
+    "profile_black_list": "Black list",
+    "matches": "Matches"
+  },
+  "modals": {
+    "manage_account": {
+      "title": "Turn off account",
+      "description": "Please tell us a reason turn off account. Its can helped us to come a better",
+      "offed_account_title": "Profile disabled!",
+      "offed_account_description": "Your profile has been disabled, now other users will not be able to see you"
+    },
+    "disable_profile": {
+      "title": "Are you sure you want to disable your profile?",
+      "description": "If you disable your profile, then...",
+      "button_cancel": "Cancel",
+      "button_disable": "Disable"
+    },
+    "age_limits": {
+      "title": "Age Restriction",
+      "description": "You can restrict the age category of users who can see your profile in the search.",
+      "options": [
+        {
+          "label": "All",
+          "key": [
+            18,
+            50
+          ]
+        },
+        {
+          "label": "18-25 years",
+          "key": [
+            18,
+            25
+          ]
+        },
+        {
+          "label": "26-35 years",
+          "key": [
+            26,
+            35
+          ]
+        },
+        {
+          "label": "36-50 years",
+          "key": [
+            36,
+            50
+          ]
+        }
+      ],
+      "button_cancel": "Cancel",
+      "button_save": "Save"
+    },
+    "clear_history": {
+      "title": "Are you sure you want to clear your viewing history?",
+      "description": "If you clear your browsing history, you can view missed profiles again in the “All Profiles” section\nYou will also have access to all missed likes",
+      "button_cancel": "Cancel",
+      "button_clear": "Clear",
+      "success": {
+        "title": "Viewing history successfully cleared!",
+        "description": "Now you can revisit previously viewed profiles"
+      }
+    },
+    "app_language": {
+      "title": "App Language",
+      "options": [
+        {
+          "value": "ru",
+          "label": "Russian"
+        },
+        {
+          "value": "en",
+          "label": "English"
+        }
+      ],
+      "button_cancel": "Cancel",
+      "button_save": "Save"
+    },
+    "deactivate_profile_warning": {
+      "title": "Are you sure you want to deactivate your profile?",
+      "description": "If you're tired of intrusive messages, you can simply hide your Telegram instead of deactivating your profile. This way, people won’t be able to message you directly, but you'll still be able to browse profiles and receive likes.",
+      "hide_telegram": "Hide Telegram",
+      "deactivate_profile": "Deactivate Profile"
+    },
+    "invisibility_mode": {
+      "title": "Invisibility Mode",
+      "description_available": "This mode is included in your subscription",
+      "description": "Invisibility Mode is available with a VIP or ULTRA subscription",
+      "advantages_title": "By enabling this mode",
+      "advantages": [
+        {
+          "title": "Your profile won't appear in search",
+          "description": "*It may take a short time to remove your profile from the top section"
+        },
+        {
+          "title": "You won’t be visible in the 'People Nearby' section",
+          "description": "But you’ll still be able to view profiles, like them, and request contact info"
+        },
+        {
+          "title": "Your activity won't appear in the 'Online' section"
+        }
+      ],
+      "subscription_needed": "* Invisibility Mode is only available with a VIP subscription or higher",
+      "button_cancel": "Cancel",
+      "button_enable": "Enable",
+      "button_to_shop": "Go to Shop"
+    },
+    "delete_account": {
+      "title": "Delete account",
+      "description": "Do you want to delete your account?",
+      "button_cancel": "Отменить",
+      "button_confirm": "Удалить"
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "balance_label": "Your Balance",
+  "balance_locale": "ru-RU",
+  "button_deposit": "Deposit",
+  "sections": {
+    "subscriptions": "Subscriptions",
+    "services": "Services"
+  },
+  "price": "{{ price }} ₽",
+  "price_from": "from {{ price }}",
+  "date_format": "MM/dd/yyyy",
+  "subscription_is_due": "due by {{ date }}",
+  "top_seller": "Top Seller",
+  "more": "More Details",
+  "unlock_subscription": {
+    "headline": "Unlock with subscription",
+    "moreBenefitsTitle": "More benefits",
+    "moreBenefitsDescription": "See all of them in the store"
+  },
+  "modals": {
+    "empty_subscription": {
+      "title": "No subscription",
+      "description": "Discover new possibilities of our app",
+      "daily": "*Subscription expands your daily limits"
+    },
+    "subscription": {
+      "title": "Subscription {{ subscription }}",
+      "description": "Subscription expands your possibilities every day",
+      "options_label": "Choose the subscription term",
+      "subscription_is_due": "Active till {{ date }}",
+      "term_plural": "{{ term }} days",
+      "sale": "Sale",
+      "term_singular": "{{ term }} day",
+      "price": "{{ price }} ₽",
+      "show_benefits": "View All Benefits",
+      "hide_benefits": "Hide",
+      "button_cancel": "Cancel",
+      "button_proceed": "Proceed",
+      "button_pause": "Pause Subscription",
+      "pause": "Pause subscription",
+      "activate": "Activate {{name}} for {{count}} {{day}}",
+      "trouble": "Have trouble with payment?",
+      "day_one": "day",
+      "day_other": "days",
+      "success": {
+        "title": "Subscription Purchased Successfully!",
+        "description": "Now you can enjoy the full benefits of the service!"
+      },
+      "errors": {
+        "impossible_purchase": {
+          "title": "Unable to Purchase Subscription",
+          "description": "Cannot purchase a subscription lower than the current one"
+        },
+        "payment_failed": {
+          "title": "Subscription Purchase Failed",
+          "description": "Card payment failed. Please try again or choose another card"
+        }
+      }
+    },
+    "deposit_balance": {
+      "title": "Top up balance",
+      "description": "Enter the top-up amount",
+      "instruction": "Minimum payment is 150 ₽",
+      "button_deposit": "Top up balance",
+      "button_telegram": "Top up via Telegram",
+      "trouble": "Have a question?",
+      "instruction_title": "What you can spend your coins on:",
+      "card_only_warning": "Subscription can only be paid by card",
+      "instructions": {
+        "top": "Promote your profile to get into the top",
+        "feed": "Send messages to the public feed",
+        "contact": "Buy people's contact info",
+        "superLike": "Send super likes"
+      },
+      "success": {
+        "title": "Success!",
+        "description": "Your balance has been topped up"
+      },
+      "errors": {
+        "payment_failed": {
+          "title": "Failed to top up balance",
+          "description": "Card payment failed. Please try again or use another card"
+        }
+      }
+    },
+    "errors": {
+      "payment_failed": {
+        "title": "Balance Top-Up Failed",
+        "description": "Card payment failed. Please try again or choose another card"
+      }
+    },
+    "publish_in_feed": {
+      "title": "Publish in Feed",
+      "description": "Create a request in the feed and all active service users will see it",
+      "instruction": "The request will stay in the feed until <0>{{ limit }}</0> others appear",
+      "price": "Posting fee - {{ price }}",
+      "message_field_description": "Tell us who you're looking for or what you'd like to do",
+      "message_field_placeholder": "Description",
+      "message_field_required": "Message must be at least 8 characters",
+      "message_field_error": "Message must not exceed 150 characters",
+      "contact_field_description": "Select the contact you want to include in the post",
+      "who_sees_message": "Who do you want to see your message?",
+      "sections": {
+        "all": "Everyone",
+        "male": "Men",
+        "female": "Women"
+      },
+      "options": [
+        "Telegram",
+        "Instagram",
+        "Leave both contacts"
+      ],
+      "no_contact_option": "Don't show my contacts",
+      "vip_message": "VIP-Message",
+      "vip_description": "Your message will be highlighted and stand out",
+      "button_cancel": "Cancel",
+      "button_proceed": "Proceed to Payment",
+      "success": {
+        "title": "Success!",
+        "description": "Post successfully published in the feed!"
+      },
+      "errors": {
+        "already_pending": {
+          "title": "Unable to Publish in Feed",
+          "description": "Your request is under moderation"
+        },
+        "payment_failed": {
+          "title": "Feed Post Failed",
+          "description": "Card payment failed. Please try again or choose another card"
+        }
+      }
+    },
+    "priority_in_dating_search": {
+      "title": "Priority",
+      "service_end": "Current service is active until {{ time }}",
+      "description": "You’ll be seen more often, increasing your chances of finding a match and raising your profile to the top.",
+      "options_label": "Select the duration of the service",
+      "option_label": "{{ term }}h",
+      "option_amount": "{{ amount }}",
+      "marketing_label": "Top price",
+      "button_cancel": "Cancel",
+      "button_proceed": "Proceed to payment",
+      "success": {
+        "title": "Success!",
+        "description": "Priority has been successfully activated!"
+      },
+      "errors": {
+        "payment_failed": {
+          "title": "Failed to activate priority",
+          "description": "Card payment failed. Please try again or use a different card"
+        }
+      }
+    },
+    "profile_advertisement": {
+      "title": "Profile Promotion",
+      "description": "We’ll send your profile to other users so you get more reactions, climb the top faster, and receive new mutual likes.",
+      "options_label": "Choose how many users will see your profile",
+      "option_label": "{{ label }} users",
+      "option": "{{ amount }}",
+      "button_cancel": "Cancel",
+      "button_proceed": "Proceed to payment",
+      "gender_label": "Who will see the promotion?",
+      "sections": {
+        "male": "Men",
+        "female": "Women",
+        "all": "Everyone"
+      },
+      "age_range": "Age range of the promotion recipients",
+      "errors": {
+        "no_corresponding_people": {
+          "title": "Profile promotion unavailable",
+          "description": "There are not enough users nearby matching the selected criteria"
+        }
+      }
+    },
+    "warnings": {
+      "not_enough_rating": {
+        "title": "Insufficient Trust Level!",
+        "description": "To use this feature, your trust rating must be at least 60%",
+        "instruction": "To raise your trust rating, add more information about yourself in the 'My Profile' section",
+        "button_close": "Close",
+        "button_to_profile": "My Profile"
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+export { AuthPhotoSection } from './ui';

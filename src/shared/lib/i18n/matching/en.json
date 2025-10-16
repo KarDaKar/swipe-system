@@ -1,0 +1,513 @@
+{
+  "sections": {
+    "all": "All",
+    "nearby": "Nearby",
+    "online": "Online",
+    "best": "Best",
+    "rates": "Ratings"
+  },
+  "subsections": {
+    "local": "By City",
+    "global": "By Russia",
+    "nearby": "Nearby",
+    "map": "On the Map",
+    "rates": "Ratings",
+    "top": "Top",
+    "tens": "Tens"
+  },
+  "actions": {
+    "skip": "Skip",
+    "back": "Back",
+    "like": "Like",
+    "superlike": "Superlike",
+    "goback": "Go to previous person",
+    "date": "Date",
+    "next": "Next"
+  },
+  "limit_reached": {
+    "title_matching": "The limit for viewing profiles today has been reached",
+    "title_likes": "The limit for viewing likes today has been reached"
+  },
+  "profile_disabled": {
+    "title": "Your profile is not activated",
+    "description": "You cannot see other people profiles",
+    "button_to_profile": "To my profile"
+  },
+  "best": {
+    "title": "Top profiles for the month",
+    "description": "Updates every 6 hours",
+    "advertisement": "Boost me",
+    "sections": {
+      "local": "In the city",
+      "global": "Global"
+    }
+  },
+  "rates": {
+    "empty_list": "No one has rated your photo yet",
+    "section_disabled": "To access this section, rate 10 photos of other users",
+    "tens": {
+      "title": "Tens",
+      "description": "People who rated your photo 10"
+    },
+    "button_rate": "Rate",
+    "limit_reached": "The limit for viewing ratings today has been reached",
+    "profile_disabled": "Your profile is not published",
+    "people_ended": {
+      "title": "No more photos to rate...",
+      "description": "Make sure to come back later!",
+      "button_text": "Back to profiles"
+    },
+    "disabled_photos": {
+      "title": "Photos under moderation",
+      "description": "Come back later"
+    }
+  },
+  "statistics": {
+    "total_users": "Total users: <0>{{ users }}</>",
+    "active_users": "Active profiles: <0>{{ users }}</>",
+    "online_users": "Online: <0>{{ users }}</>"
+  },
+  "person_card": {
+    "name": "{{ name }}, {{ age }}",
+    "missed_like_male": "You missed a like!",
+    "missed_like_female": "You missed a like!",
+    "ready_to_meet_female": "Ready to meet",
+    "ready_to_meet_male": "Ready to meet",
+    "super_like": "Super Like",
+    "actions": {
+      "skip": "Skip",
+      "date": "Date",
+      "contact": "Contact",
+      "superlike": "Superlike",
+      "like": "Like"
+    }
+  },
+  "tutorial": {
+    "button_finish": "Finish",
+    "initial": {
+      "title": "Welcome to the 'All Profiles' section",
+      "description": "Here are the profiles of all registered users",
+      "continue": "Tap anywhere to continue"
+    },
+    "person_card": {
+      "title": "This is a person's profile",
+      "continue": "Tap on the profile to continue"
+    },
+    "actions": {
+      "title": "These are the buttons for interacting with the profile",
+      "continue": "Tap anywhere to continue"
+    },
+    "like": {
+      "title": "Like button",
+      "description": "If you like the person, you can like them",
+      "continue": "Tap the button to continue"
+    },
+    "swipe_right": {
+      "description": "You can also swipe right to like",
+      "continue": "Swipe right to continue"
+    },
+    "super_like": {
+      "title": "Super Like button",
+      "description": "If you really like the person, you can give them a Super Like",
+      "continue": "Tap the button to continue"
+    },
+    "skip": {
+      "title": "Dislike button",
+      "description": "If you don't like the person, you can skip them",
+      "continue": "Tap the button to continue"
+    },
+    "swipe_left": {
+      "description": "You can also swipe left to skip",
+      "continue": "Swipe left to continue"
+    },
+    "invite": {
+      "title": "This is the invite button",
+      "description": "If you want to spend time with this person, you can invite them to one of their or your favorite places",
+      "continue": "Tap the button to continue"
+    },
+    "additional_info": {
+      "title": "Opening profile description",
+      "continue": "Swipe up to continue"
+    },
+    "photos": {
+      "title": "View photos",
+      "continue": "To browse photos, tap on the edges of the card"
+    }
+  },
+  "modals": {
+    "full_card": {
+      "sections": {
+        "common": "Common",
+        "socials": "Socials",
+        "places": "Places"
+      },
+      "actions": {
+        "skip": "Skip",
+        "like": "Like",
+        "superlike": "Superlike",
+        "date": "Invite"
+      },
+      "placeholder_male": "{{ name }} didn't tell us about himself yet \uD83D\uDE41",
+      "placeholder_female": "{{ name }} didn't tell us about herself yet \uD83D\uDE41",
+      "purchase_contact_prompt_male": "You can purchase the contact to find out his details yourself",
+      "purchase_contact_prompt_female": "You can purchase the contact to find out her details yourself",
+      "button_check_compatibility": "Analyze compatibility",
+      "button_invite_in": "Invite in \"{{ title }}\"",
+      "socials": "Social Networks",
+      "telegram": "Telegram",
+      "instagram": "Instagram",
+      "both_contacts": "Both Contacts",
+      "about": "About",
+      "wishes": "Wishes",
+      "interests": "Interests",
+      "physical": "Physical Characteristics",
+      "place": "Top position - {{ place }}",
+      "likes": "Likes - {{ likes }}",
+      "weight": "{{ weight }} kg",
+      "growth": "{{ growth }} cm",
+      "show_all": "Show all",
+      "kids": "Kids",
+      "zodiac_sign": "Zodiac Sign",
+      "accommodation": "Living Conditions",
+      "income": "Income",
+      "other": "Other",
+      "pisces": "Pisces",
+      "gemini": "Gemini",
+      "sagittarius": "Sagittarius",
+      "virgo": "Virgo",
+      "taurus": "Taurus",
+      "capricorn": "Capricorn",
+      "scorpio": "Scorpio",
+      "leo": "Leo",
+      "libra": "Libra",
+      "aquarius": "Aquarius",
+      "aries": "Aries",
+      "cancer": "Cancer",
+      "button_get_socials": "Get Contact",
+      "button_invite": "Invite",
+      "invitation_success": {
+        "title": "Invitation sent!",
+        "description": "While you wait for a response, feel free to continue browsing profiles"
+      },
+      "invitation_error": {
+        "title": "Invitation not sent",
+        "description": "You have already invited this person on a date"
+      }
+    },
+    "ready_to_meet": {
+      "title": "Ready to meet",
+      "confirmed_ready": "Confirmed readiness to meet now",
+      "profile_ready_description": "When 'Ready to meet' is enabled, users will see this on your profile",
+      "continue_search": "Continue searching"
+    },
+    "ready_to_meet_description": {
+      "title": "How it works?",
+      "description": "You activate “Readiness to meet“, it would appear on your profile and increase its attraction for other people",
+      "profile_ready_description": "When active, “Readiness to meet” will be seen by other people on your profile",
+      "continue_search": "Got it"
+    },
+    "telegram_share_description": {
+      "title": "How does it work?",
+      "description": "People can get your Telegram contact to reach out to you directly",
+      "profile_ready_description": "Having a visible Telegram contact increases trust and interest in your profile, but you can hide it at any time",
+      "continue_search": "Got it"
+    },
+    "emotions_description": {
+      "header": "Way of communicating – emotions",
+      "subtext": "Everyone has swipes, but here at Soul, we express emotions differently!",
+      "checkbox_label": "I've read about the emotions",
+      "button": "Got it",
+      "items": {
+        "passion": {
+          "title": "Passion",
+          "description": "If you feel sexual attraction"
+        },
+        "harmony": {
+          "title": "Harmony",
+          "description": "If you like someone and want to get to know them better"
+        },
+        "respect": {
+          "title": "Respect",
+          "description": "If you're looking to talk, be friends, and find common interests"
+        },
+        "info": {
+          "title": "Info"
+        }
+      }
+    },
+    "compatibility": {
+      "title": "Compatibility",
+      "button_telegram": "Chat in Telegram",
+      "button_details": "Detailed analysis",
+      "generating_analysis": "Analyzing compatibility...",
+      "generating_detailed_analysis": "Generating detailed analysis..."
+    },
+    "get_contact": {
+      "title": "Getting contact",
+      "information": "Information",
+      "description": "<0>{{ contact }}</0> of the user <0>{{ name }}</0>",
+      "telegram": "Telegram",
+      "instagram": "Instagram",
+      "both_contacts": "Both Contacts",
+      "payment": "Payment:",
+      "free_contacts": "Free ({{ contacts }})",
+      "price": "Contact cost - <0>{{ price }}</0>",
+      "button_cancel": "Cancel",
+      "button_purchase": "Purchase",
+      "button_write": "Chat",
+      "button_deposit": "Top up balance",
+      "low_balance": "Insufficient funds",
+      "about": "About",
+      "wishes": "Wishes",
+      "errors": {
+        "low_balance": {
+          "title": "Failed to purchase contact",
+          "description": "Insufficient coins in balance"
+        },
+        "payment_failed": {
+          "title": "Failed to purchase contact",
+          "description": "Card payment failed. Please try again or choose another card"
+        }
+      }
+    },
+    "contact_purchased": {
+      "title": "Contact acquired!",
+      "telegram": "Telegram",
+      "instagram": "Instagram",
+      "both_contacts": "Contact",
+      "description": "<0>{{ contact }}</0> of the user <0>{{ name }}</0> successfully acquired",
+      "instruction": "*If the contact is unavailable, you can file a complaint, the user will be blocked, and your money will be refunded.",
+      "button_to_contacts": "To contacts",
+      "button_what_to_say": "How to start a conversation?",
+      "profile_analysis": "Profile analysis",
+      "suggestion": "Here's how I suggest starting the conversation:",
+      "change_text": "Another text",
+      "button_send": "Send",
+      "generation_placeholder": "The beginning of communication will be easy, try to generate the first message and not bother your head ;)",
+      "button_create": "Generate",
+      "button_refresh": "Regenerate"
+    },
+    "report": {
+      "title": "Report profile",
+      "description": "Specify the reason for the report",
+      "offense": "Offense",
+      "unavailable": "Unavailable Telegram contact",
+      "scam": "Scam",
+      "sex_service": "Sexual services",
+      "button_cancel": "Cancel",
+      "button_report": "Submit",
+      "failed_report_title": "Failed to submit report",
+      "failed_report_description": "You have already reported this user"
+    },
+    "successful_report": {
+      "title": "Report successfully submitted!",
+      "description": "We will review your report and take appropriate action.\n In the meantime, feel free to continue using the service",
+      "button_to_dating": "Back to profiles"
+    },
+    "super_like": {
+      "title": "Super Like",
+      "description": "According to our statistics, 57% of people message first after receiving a Super Like",
+      "price": "Cost - 100",
+      "button_give_super_like": "Give Super Like",
+      "success": {
+        "title": "Super Like successfully given!",
+        "description": "Great, now they'll definitely notice you"
+      },
+      "errors": {
+        "low_balance": {
+          "title": "Failed to give Super Like",
+          "description": "Insufficient coins in balance"
+        },
+        "payment_failed": {
+          "title": "Failed to give Super Like",
+          "description": "Card payment failed. Please try again or choose another card"
+        },
+        "too_many_likes": {
+          "title": "Failed to give Super Like",
+          "description": "You cannot give a Super Like to the same user more than 10 times"
+        }
+      }
+    },
+    "share_location": {
+      "title": "Share location",
+      "description": "Before viewing people nearby, you need to share your location.",
+      "instruction": "Please share your location.",
+      "button_share": "Share location"
+    },
+    "missed_like": {
+      "title": "Missed Like",
+      "description": "You missed a like from <0>{{ name }}</0>",
+      "button_go_back": "Return to Profile",
+      "button_cancel": "Skip"
+    },
+    "swipe_back": {
+      "title": "Action Confirmation",
+      "description": "You can return to the previous profile",
+      "instruction": "Returning to the previous profile is available <0>for free</0> with an active <0>subscription</0>",
+      "button_to_shop": "Go to Shop",
+      "button_proceed": "Pay",
+      "errors": {
+        "low_balance": {
+          "title": "Failed to send Super Like",
+          "description": "Not enough coins in the balance"
+        },
+        "payment_failed": {
+          "title": "Failed to send Super Like",
+          "description": "Card payment failed. Please try again or select another card"
+        }
+      }
+    },
+    "mutual_like": {
+      "title": "Mutual Like",
+      "description": "You and <0>{{ name }}</0> like each other",
+      "telegram": "{{ username }}",
+      "instruction": "It's the perfect time to start chatting",
+      "button_to_likes": "To Likes",
+      "button_what_to_say": "How to start a conversation?"
+    },
+    "filter": {
+      "title": "Filtering",
+      "description": "Filters for age and global search apply only to the <0>\"All Profiles\"</0> and <0>\"People Online\"</0> sections",
+      "warning": "If there are no people matching the specified age criteria, profiles outside the specified range will be suggested",
+      "gender": "Gender",
+      "city": "City",
+      "male": "Male",
+      "female": "Female",
+      "age_range": "Desired age",
+      "button_cancel": "Back",
+      "button_save": "Save",
+      "global_search": "Global Search",
+      "verified_only": "Verified Users Only",
+      "subscribed_only": "Users with subscription only",
+      "subscription_needed": {
+        "title": "This feature is only available with an ULTRA subscription",
+        "description": "You can go to the shop"
+      }
+    },
+    "select_photo": {
+      "title": "Select Photo",
+      "description": "Choose a photo that users will see and evaluate",
+      "button_cancel": "Cancel",
+      "button_confirm": "Select",
+      "success": {
+        "title": "Photo Selected!",
+        "description": "It is now available for others to rate"
+      },
+      "error": {
+        "title": "Failed to select photo",
+        "description": "The photo or profile is under moderation"
+      }
+    },
+    "hidden_profile_warning": {
+      "title": "Your trust rating is <0>below 35</0>",
+      "description": "With this rating, you can view other people's profiles, but they will not see your profile or your likes.",
+      "instruction": "Once you increase your rating, your likes will become visible to others",
+      "button_to_profile": "Increase Rating",
+      "discard_text": "Go to section"
+    },
+    "best_filter": {
+      "title": "Choose a Subsection",
+      "description": "Select which profiles you'd like to see now",
+      "local": "By City",
+      "global": "Across Russia",
+      "button_submit": "Confirm"
+    },
+    "coordinates": {
+      "title": "You need to send your coordinates to access the section",
+      "description": "Make sure your location service is enabled",
+      "button_submit": "Send"
+    },
+    "actions": {
+      "title": "More actions",
+      "report": "Report",
+      "block": "Block",
+      "toast_success_title": "User blocked",
+      "toast_success_description": "Now they won't be able to view your profile or write messages to you",
+      "toast_fail_title": "Error",
+      "toast_fail_description": "Failed to block user"
+    }
+  },
+  "people_ended": {
+    "title_matching": "No More Profiles...",
+    "title_likes": "No Likes...",
+    "description_global_enabled": "Make sure to come back later!",
+    "button_text_global_enabled": "Back to Profiles",
+    "description": "You can enable global search if you want to see new profiles",
+    "button_text": "Enable Global Search"
+  },
+  "limits": {
+    "disabled": {
+      "title": "Profile not published",
+      "description": "Publish your profile to access the service and its sections",
+      "button_action": "Go to settings",
+      "button_cancel": "Later"
+    },
+    "limit_exceeded": {
+      "title": "Profile view limit reached",
+      "description": "You've reached your daily profile viewing limit.",
+      "instruction": "You can continue viewing profiles by purchasing a subscription.",
+      "button_action": "Go to shop",
+      "button_cancel": "Come back tomorrow",
+      "possibilities": "Discover new possibilities",
+      "possibilities_description": "Watch people without any limitations and find your soulmate"
+    },
+    "likes_exceeded": {
+      "title": "Like view limit reached",
+      "title_no_sub": "Like viewing unavailable",
+      "description": "You've reached your daily like viewing limit.",
+      "description_no_sub": "Like viewing is available only with a subscription",
+      "instruction": "You can continue viewing profiles by purchasing a subscription.",
+      "button_action": "Go to shop",
+      "button_cancel": "I'll wait until tomorrow"
+    },
+    "chats_exceeded": {
+      "title": "Cannot open chats",
+      "description": "Your limit to open chats is over for today",
+      "instruction": "You can continue to chat if you subscribe",
+      "button_action": "Shop",
+      "button_cancel": "I will wait"
+    },
+    "lowest_rating": {
+      "title": "This section is currently unavailable to you",
+      "description": "With this rating, you can't access this section",
+      "instruction": "You can increase your trust rating by adding more details to your profile",
+      "button_action": "Go to shop",
+      "button_cancel": "Fill out profile"
+    },
+    "low_rating": {
+      "title": "This section is currently unavailable to you",
+      "description": "With this rating, you can't access this section",
+      "instruction": "You can increase your trust rating by adding more details to your profile",
+      "button_action": "Go to shop",
+      "button_cancel": "Fill out profile"
+    },
+    "hidden_profile": {
+      "title": "Increase your trust rating",
+      "description": "Your rating unlocks new features in the app",
+      "instruction": "As soon as your rating increases, your likes will become visible to other users",
+      "button_action": "Go to shop",
+      "button_cancel": "Fill out profile"
+    },
+    "photo_needed": {
+      "title": "No photo uploaded",
+      "description": "Add at least one photo to use this feature",
+      "instructions": "Go to your profile, select a main photo and send it to us",
+      "button_action": "Go to profile",
+      "button_cancel": "Close"
+    },
+    "subscription_needed": {
+      "title": "Subscription required to access this section",
+      "description": "This section is only available to subscribed users",
+      "instruction": "You can access this section by purchasing a subscription.",
+      "button_action": "Go to Shop",
+      "button_cancel": "Come back tomorrow"
+    },
+    "verification_needed": {
+      "title": "Verification required",
+      "description": "Verify your identity to use this feature",
+      "instruction": "You can do this in your profile by clicking 'Verify identity'",
+      "button_action": "Verify identity",
+      "button_cancel": "Come back later"
+    }
+  }
+}

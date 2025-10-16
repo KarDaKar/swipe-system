@@ -1,0 +1,260 @@
+{
+  "referral": {
+    "background": {
+      "alt": "Приглашай друзей"
+    },
+    "image": {
+      "alt": "Бонусы"
+    },
+    "friends": {
+      "title": "Друзья"
+    },
+    "stepsTitle": "Всего три шага",
+    "step1": {
+      "title": "Шаг 1. Делись ссылкой",
+      "description": "Делись ссылкой с другом, чтобы получить {{reward}}",
+      "reward": {
+        "coins": "700 душкоинов",
+        "ultra": "подписку ULTRA"
+      }
+    },
+    "step2": {
+      "title": "Шаг 2. Друг регистрируется",
+      "description": "За регистрацию друга ты получишь 200 душкоинов"
+    },
+    "step3": {
+      "title": "Шаг 3. Получай бонусы",
+      "description": {
+        "coins": "Когда друг подтвердит личность, мы начислим тебе ещё 500 душкоинов",
+        "ultra": "Когда друг подтвердит личность, ты получишь подписку <0>ULTRA<1/></0> на 1 день"
+      }
+    },
+    "click_to_copy": "Нажми на ссылку, чтобы скопировать ее в буфер обмена",
+    "copy": {
+      "success": {
+        "title": "Отлично!",
+        "description": "Ссылка скопирована в буфер обмена"
+      },
+      "error": {
+        "title": "Ошибка!",
+        "description": "Не удалось скопировать ссылку"
+      }
+    }
+  },
+  "promo": {
+    "copy": {
+      "success": {
+        "title": "Отлично!",
+        "description": "Ссылка скопирована в буфер обмена"
+      },
+      "error": {
+        "title": "Ошибка!",
+        "description": "Не удалось скопировать ссылку"
+      }
+    },
+    "coinsInstructions": {
+      "title": "Трать душкоины:",
+      "top": "Рекламируй анкету",
+      "feed": "Пиши сообщения в ленту",
+      "contact": "Покупай контакты людей",
+      "priority": "Бусти анкету в поиске"
+    },
+    "bonusTitle": "Получи бонус - {{reward}} душкоинов",
+    "rewardPhotos": "Добавь больше фото в профиле и получи {{reward}} душкоинов на счёт.",
+    "verified_only": "*Акция доступна только для верифицированных пользователей",
+    "rewardVerification": "Подтверди личность и получи {{reward}} душкоинов на счёт.",
+    "rewardField": "Заполни поле «{{field}}» в профиле и получи {{reward}} душкоинов на счёт.",
+    "labels": {
+      "name": "Имя",
+      "age": "Возраст",
+      "gender": "Пол",
+      "male": "Мужской",
+      "female": "Женский",
+      "about": "О себе",
+      "zodiac_sign": "Знак зодиака",
+      "instagram": "Instagram",
+      "district": "Район",
+      "weight": "Вес",
+      "growth": "Рост",
+      "income": "Доход",
+      "accommodation": "Условия проживания",
+      "kids": "Дети",
+      "goals": "Цели",
+      "wishes": "Желания",
+      "interests": "Интересы"
+    },
+    "feed": {
+      "title": "Публикация в ленте",
+      "description": "Напиши сообщение в ленте и его увидят все активные пользователи сервиса",
+      "list": {
+        "bigReach": "Получишь большой охват",
+        "manyReactions": "Получишь много реакций"
+      }
+    },
+    "feedback": {
+      "title": "Порекомендуете сервис друзьям?",
+      "modal": {
+        "title": "Помогите SOUL DATING стать лучше",
+        "description": "Расскажите, что вам нравится в сервисе, а что можно улучшить",
+        "placeholder": "Ваше мнение",
+        "send": "Отправить"
+      }
+    },
+    "priority": {
+      "title": "Забусти анкету в поиске",
+      "description": "Хочешь быть в топе, собрать много реакций и симпатий? Вперед!",
+      "list": {
+        "topSearch": "Поднимем анкету на 1-ое место в поиске",
+        "bigReach": "Получишь большой охват",
+        "manyReactions": "Получишь много реакций"
+      }
+    },
+    "advertisement": {
+      "title": "Рекламируй свою анкету",
+      "description": "Разошлём анкету другим пользователям, ты получишь реакции, быстрее поднимешься в топе и получишь новые взаимные симпатии",
+      "list": {
+        "topSearch": "Залетаешь в топ",
+        "manyReactions": "Получишь много реакций",
+        "bigReach": "Получишь большой охват",
+        "findSoul": "Найдешь свою душу"
+      }
+    },
+    "subscription": {
+      "title": "Подписка ULTRA",
+      "description": "Разошлём анкету другим пользователям, ты получишь реакции, быстрее поднимешься в топе и получишь новые взаимные симпатии",
+      "list": {
+        "item1": "Залетаешь в топ",
+        "item2": "Анкету видят чаще",
+        "item3": "Больше шансов познакомиться"
+      }
+    },
+    "warning": {
+      "title": "Внимание",
+      "description": "Будь внимательнее! Как избежать мошенников:",
+      "details": {
+        "crypto": {
+          "title": "Крипто-развод",
+          "description": "Если вам предлагают «гарантированную прибыль» в крипте или просят вложить деньги — это 99% мошенничество."
+        },
+        "transfers": {
+          "title": "Переводы до встречи",
+          "description": "Никогда не отправляйте деньги незнакомцам, даже под эмоциями. Настоящие отношения начинаются с общения, а не с платежей."
+        },
+        "links": {
+          "title": "Подозрительные ссылки",
+          "description": "Не переходите по странным ссылкам и не вводите данные на непроверенных сайтах."
+        },
+        "profile": {
+          "title": "Подозрительно хороший профиль",
+          "description": "Если анкета выглядит как модель из журнала, но пишет шаблонно - возможно, это бот или скам."
+        }
+      },
+      "warningText": "Наш сервис заботится о вашей безопасности, но ваша внимательность — главная защита!"
+    },
+    "likes": {
+      "title": "Просматривай лайки за лайки"
+    },
+    "referral": {
+      "title": "Получай бонусы за друзей",
+      "title_subscription": "Получай подписку за друзей"
+    },
+    "buttons": {
+      "verify": "Подтвердить",
+      "fill": "Заполнить",
+      "try": "Попробовать",
+      "continue": "Продолжить",
+      "invite": "Пригласить друга",
+      "connect": "Подключить",
+      "copy": "Нажми на ссылку, чтобы скопировать её"
+    }
+  },
+  "challenges": {
+    "challenges_alt": "Челленджи",
+    "challenges_header": "Выполняй челленджи и получай бонусы!",
+    "challenges_timer_label": "До обновления челленджей",
+    "challenges_no_timer": "Без ограничений по времени",
+    "sections": {
+      "daily": "Миссии дня",
+      "unique": "Специальные"
+    },
+    "daily": "Ежедневные задания",
+    "unique": "Специальные задания",
+    "button_collect": "Забрать",
+    "button_collected": "Получено",
+    "button_reward": "Награда",
+    "reward_coins": "{{ reward }} душкоинов",
+    "reward_days": "{{count}} день",
+    "amount": "еще {{amount}}",
+    "reward_like": "{{count}} лайк",
+    "reward_like_plural": "{{count}} лайка",
+    "reward_days_plural": "{{count}} дней",
+    "button_to": "Перейти",
+    "progress": "{{ progress }}/{{ required }}",
+    "reward_information": {
+      "title": "Награда",
+      "go_to_task": "Перейти к заданию!",
+      "money_prize": "{{count}}",
+      "money_prize_plural": "{{count}}",
+      "money_prize_0": "{{count}}",
+      "coins": "{{count}} душкоинов",
+      "money_description": "За выполнение задания ты получишь {{reward}} на свой счёт",
+      "likes_prize": "{{count}} лайк",
+      "likes_prize_plural": "{{count}}",
+      "likes_prize_0": "{{count}}",
+      "likes_description": "Заверши задание и получи {{reward}} просмотр лайка",
+      "vip_prize": "{{count}} день",
+      "vip_prize_plural": "{{count}} дня",
+      "vip_prize_0": "{{count}} дней",
+      "vip_description": "Получи VIP-доступ на {{reward}} дней",
+      "ultra_prize": "{{count}} день",
+      "ultra_prize_plural": "{{count}} дня",
+      "ultra_prize_0": "{{count}} дней",
+      "ultra_description": "Пользуйся ULTRA после выполнения задания",
+      "telegram_prize": "{{count}} контакт",
+      "telegram_prize_plural": "{{count}} контакта",
+      "telegram_prize_0": "{{count}} контактов",
+      "telegram_description": "Ты сможешь получить контакты пользователей в Telegram"
+    }
+  },
+  "gaming_activities": {
+    "roulette": {
+      "title": "Рулетка",
+      "description": "Испытай удачу и выигрывай"
+    },
+    "challenges": {
+      "title": "Челленджи",
+      "description": "Выполняй и забирай награду"
+    },
+    "prize": {
+      "title": "Награда",
+      "coins_prize": "{{count}}",
+      "coins_prize_plural": "{{count}}",
+      "coins_prize_0": "{{count}}",
+      "coins": "{{count}} душкоинов",
+      "coins_description": "Мы зачислили {{reward}} на твой счёт",
+      "likes_view_prize": "Мы зачислили тебе {{count}} просмотр лайка",
+      "likes_view_prize_plural": "Мы зачислили тебе {{count}} просмотров лайка",
+      "likes_view_prize_0": "{{count}}",
+      "likes_view_description": "Ты получил {{reward}} просмотр лайка",
+      "vip_sub_prize": "{{count}} день",
+      "vip_sub_prize_plural": "{{count}} дня",
+      "vip_sub_prize_0": "{{count}} дней",
+      "vip_sub_description": "Получи VIP-доступ на {{reward}} день",
+      "ultra_sub_prize": "{{count}} день",
+      "ultra_sub_prize_plural": "{{count}} дня",
+      "ultra_sub_prize_0": "{{count}} дней",
+      "ultra_sub_description": "Пользуйся ULTRA {{reward}} дней",
+      "free_telegram_prize": "{{count}} контакт",
+      "free_telegram_prize_plural": "{{count}} контакта",
+      "free_telegram_prize_0": "{{count}} контактов",
+      "free_telegram_description": "Теперь тебе доступен бесплатный контакт в Telegram",
+      "free_feed_company_description": "Теперь тебе доступен бесплатный поиск компании",
+      "free_boost_description": "Твоя анкета бесплатно поднята в топ на 3 часа",
+      "free_super_like_description": "Ты получил бесплатный суперлайк — пусть тебя заметят",
+      "free_invite_description": "Теперь ты можешь бесплатно пригласить кого-то на свидание",
+      "premium_description": "Ты получил Telegram Premium на 3 месяца — наслаждайся привилегиями",
+      "gift_bear_description": "Ты получил милого мишку в Telegram — сделай чей-то день теплее",
+      "gift_diamond_description": "Ты получил алмаз в Telegram — впечатляй с блеском"
+    }
+  }
+}

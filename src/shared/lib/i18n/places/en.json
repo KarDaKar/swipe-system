@@ -1,0 +1,110 @@
+{
+  "search": "Search for a place",
+  "search_plug": "Here we will show you results",
+  "cancel_search": "Cancel",
+  "add_place": "Add a place",
+  "empty_search": "Nothing found",
+  "empty_list": "There are no places nearby in this category",
+  "sections": {
+    "events": "Events",
+    "breakfast": "Breakfast",
+    "restaurant": "Restaurants",
+    "sport": "Sports Clubs"
+  },
+  "wishlists": {
+    "user": "My Places",
+    "person_male": "His Places",
+    "person_female": "Her Places",
+    "all": "All Places"
+  },
+  "invitation": {
+    "title": "Date Place",
+    "empty_list": "There are no favorite places in this category yet"
+  },
+  "favorite_places": {
+    "title": "Favorite Places",
+    "empty_list": "There are no favorite places in this category yet"
+  },
+  "place": {
+    "button_expand": "Show all",
+    "button_hide": "Hide",
+    "button_invite": "Invite",
+    "button_find_company": "Find company",
+    "free_usage": "Free ({{ number }})",
+    "time_format": "MM.dd HH:mm",
+    "number_format": "en-US",
+    "unconfirmed_user": {
+      "title": "Cannot send invitation",
+      "description": "Most likely, you haven’t completed verification"
+    },
+    "success": {
+      "title": "Invitation sent!",
+      "description": "While waiting for a reply, feel free to browse more profiles"
+    },
+    "error": {
+      "title": "Invitations unavailable",
+      "description": "You have no available invitations or your profile is disabled"
+    },
+    "duplicate_invite": {
+      "title": "Invitation not sent",
+      "description": "You’ve already invited this person on a date"
+    }
+  },
+  "modals": {
+    "people_added_place": {
+      "title": "They are interested in this place",
+      "more": "More"
+    },
+    "search_company": {
+      "title": "Find Company",
+      "description": "Want to go to a place but have no one to go with? We’ll send a notification to selected users with an offer to join you",
+      "free_with_ultra": "Free with ULTRA",
+      "once_a_day": "Once a day",
+      "subscribe_button": "Subscribe",
+      "methods_section": "Send To",
+      "send_invitation_button": "Send Invitation",
+      "success_toast_title": "Success!",
+      "success_toast_description": "Your invitation has been successfully sent"
+    },
+    "invite_people": {
+      "title": "Choose who you want to invite to \"{{ placeName }}\"",
+      "empty_list": "No contacts yet",
+      "sections": {
+        "unrequited": "My Likes",
+        "contacts": "Contacts"
+      }
+    },
+    "invite_other": {
+      "title": "Couldn't find the right place?",
+      "description": "If you couldn't find the right place for a date, suggest your own",
+      "required": "Required field",
+      "too_long": "Name is too long",
+      "button_invite": "Invite",
+      "success": {
+        "title": "Invitation Sent!",
+        "description": "While waiting for a response, you can continue browsing profiles"
+      }
+    },
+    "active_invitation": {
+      "title": "Invitation",
+      "description_male": "{{ name }} invited you on a date",
+      "description_female": "{{ name }} invited you on a date",
+      "person_invites": "Invites you on a date",
+      "looking_for_company": "Looking for company",
+      "place": "Meeting place - <0>{{ placeName }}</0>",
+      "button_cancel": "Decline",
+      "button_confirm": "Accept"
+    },
+    "checkin": {
+      "title": "I'm here now",
+      "description": "If you’re at this venue and want to find some company for the evening – check in! We’ll send notifications to nearby users, and someone might want to join you.",
+      "can_checkin": "You can check in here now",
+      "time_left": "You can check in again in",
+      "button": "Check in",
+      "no_more_today": "No more check-ins left today",
+      "checked_in_recently": "Checked in here within the last hour",
+      "show_mock": "We’ll show people who’ve checked in at this place"
+    }
+  },
+  "empty": "Places is empty"
+}

@@ -1,0 +1,301 @@
+{
+  "username": "{{ name }}, {{ age }}",
+  "how_people_see_me": "Как люди видят меня?",
+  "moderation": "Твоя анкета сейчас на модерации",
+  "recheck": "Твоя анкета не прошла модерацию",
+  "banned": "Твоя анкета заблокирована",
+  "ready_to_meet": "Готовность к встрече",
+  "likes": "Симпатии",
+  "top_place": "Топ",
+  "no_visits": "Пока никто не посетил твою анкету",
+  "my_guests": "Мои гости",
+  "all": "Все",
+  "my_contacts": "Мои контакты",
+  "contacts_description": "Здесь мы храним все твои контакты",
+  "subscription": "Подписка",
+  "subscription_until": "Действует до {{ date }}",
+  "button_save": "Сохранить",
+  "verification_0": "Подтвердить личность",
+  "verification_1": "Проверяем вашу видео-верификацию...",
+  "on_moderation": "Идет модерация",
+  "services": "Услуги",
+  "challenges": "Игровые активности",
+  "challenges_description": "Выполняй челленджи за призы или испытай удачу в рулетке",
+  "to_shop": "В магазин",
+  "confidence_rating": "{{ rating }}%",
+  "place_in_global_top": " {{ place }}",
+  "place_in_local_top": "Место в городе  {{ city }}: {{ place }}",
+  "has_changed": "(Изменено)",
+  "pisces": "Рыбы",
+  "gemini": "Близнецы",
+  "sagittarius": "Стрелец",
+  "virgo": "Дева",
+  "taurus": "Телец",
+  "capricorn": "Козерог",
+  "scorpio": "Скорпион",
+  "leo": "Лев",
+  "libra": "Весы",
+  "aquarius": "Водолей",
+  "aries": "Овен",
+  "cancer": "Рак",
+  "toasts": {
+    "moderation_title": "Отлично!",
+    "moderation_description": "Твоя анкета ушла на модерацию",
+    "success_title": "Отлично!",
+    "success_description": "Твоя анкета успешно обновлена",
+    "error_title": "Ошибка",
+    "error_description": "Что-то пошло не так!",
+    "invalid_data_title": "Ошибка",
+    "invalid_data_description": "Введены некорректные или неполные данные"
+  },
+  "manage": {
+    "delete_profile": "Удалить аккаунт",
+    "account_turn_on": "Включить анкету",
+    "account_turn_off": "Отключить анкету",
+    "unavailable_account_title": "Действие невозможно",
+    "unavailable_account_description": "Доступ ограничен. Обратитесь в поддержку",
+    "unresolved_cause_title": "Действие невозможно",
+    "unresolved_cause_description": "У вас есть проблемы модерации анкеты",
+    "on_account_title": "Анкета включена!",
+    "on_account_description": "Ваша анкета включена, теперь вас могут увидеть другие пользователи"
+  },
+  "edit_photos": {
+    "title": "Мои фото",
+    "note": "*Основная фотография - первая ячейка",
+    "update_success_title": "Отлично!",
+    "update_success_description": "Фото обновлено",
+    "update_error_title": "Неподходящее фото",
+    "update_error_default_description": "На фото должно быть видно, как ты выглядишь",
+    "update_button": "Обновить фото",
+    "upload_button": "Загрузи фото",
+    "editing_disabled": "Редактирование фото недоступно во время модерации"
+  },
+  "photos": {
+    "close_update_profile": {
+      "title": "У тебя есть несохраненные фотографии",
+      "description": "Ты изменил фотографии своей анкеты, но не сохранил их.\nУверен, что хочешь выйти?",
+      "button_cancel": "Остаться",
+      "button_confirm": "Выйти"
+    },
+    "title": "Изменить фото",
+    "button_save": "Обновить фото",
+    "confirmation": "Ты уверен, что хочешь удалить фото?",
+    "button_cancel": "Отмена",
+    "button_confirm": "Подтвердить"
+  },
+  "placeholders": {
+    "default": "Не указано",
+    "instagram": "@instagram",
+    "about": "Расскажите немного о себе",
+    "accommodation": "Твое жилье",
+    "income": "Твой доход",
+    "interests": "Чем ты увлекаешься"
+  },
+  "labels": {
+    "counter": "Выбрано {{ selected }} из {{ limit }}",
+    "personal_info": "Персональные данные",
+    "moderation_status": "Проверка",
+    "name": "Имя",
+    "age": "Возраст",
+    "gender": "Пол",
+    "male": "Мужской",
+    "female": "Женский",
+    "about": "О себе",
+    "zodiac_sign": "Знак зодиака",
+    "instagram": "Instagram",
+    "city": "Город",
+    "district": "Район",
+    "physical_info": "Физические характеристики",
+    "weight": "Вес",
+    "height": "Рост",
+    "social_status": "Статус и доход",
+    "income": "Доход",
+    "accommodation": "Условия проживания",
+    "social_role": "Роль в обществе",
+    "goals_and_interests": "Цели и интересы",
+    "kids": "Дети",
+    "goals": "Цели",
+    "wishes": "Желания",
+    "interests": "Интересы",
+    "places": "Любимые места",
+    "religion": "Религия"
+  },
+  "success": {
+    "title": "Поле {{ name }} успешно изменено",
+    "description": "Ты можешь редактировать профиль дальше или перейти в другие разделы"
+  },
+  "errors": {
+    "permissions_declined": {
+      "title": "Не удалось открыть галлерею!",
+      "description": "Возможно нам не хватает прав"
+    },
+    "moderating_fields": {
+      "title": "Анкета на модерации",
+      "description": "Сейчас ты не можешь изменить эту информацию"
+    },
+    "photos_moderating": {
+      "title": "Данное фото пока нельзя изменять",
+      "description": "Фотографии или ваша анкета находятся на модерации"
+    }
+  },
+  "modals": {
+    "update_profile": {
+      "title": "Обновление данных",
+      "description": "Ты уверен, что хочешь сохранить изменённые данные в профиле?",
+      "button_save": "Сохранить",
+      "button_discard": "Сбросить данные"
+    },
+    "read_to_meet": {
+      "ready": "Готовность к встрече",
+      "confirmed_ready": "Подтвердил{{suffix}} свою готовность встретиться сейчас",
+      "profile_ready_description": "При включении “Готовность к встрече” пользователи будут видеть это на твоей анкете",
+      "continue_search": "Продолжить поиск"
+    },
+    "likes": {
+      "title": "Симпатии",
+      "allTime": "За все время",
+      "month": "За месяц",
+      "emotions": "Эмоции",
+      "button": "В симпатии"
+    },
+    "edit": {
+      "title": "{{ label }}",
+      "button_save": "Изменить",
+      "button_discard": "Сбросить",
+      "button_cancel": "Отменить",
+      "is_moderation_field": "Это поле подлежит модерации. После его изменения ты сможешь подтвердить отправку",
+      "labels": {
+        "counter": "Выбрано {{ selected }} из {{ limit }}",
+        "name": "Имя",
+        "age": "Возраст",
+        "gender": "Пол",
+        "male": "Мужской",
+        "female": "Женский",
+        "about": "О себе",
+        "zodiac_sign": "Знак зодиака",
+        "instagram": "Instagram",
+        "district": "Район",
+        "weight": "Вес",
+        "growth": "Рост",
+        "income": "Доход",
+        "accommodation": "Условия проживания",
+        "kids": "Дети",
+        "religion": "Религия",
+        "goals": "Цели",
+        "wishes": "Желания",
+        "interests": "Интересы"
+      },
+      "placeholders": {
+        "name": "Введи свое имя",
+        "age": "Введи свой возраст",
+        "gender": "Пол",
+        "about": "Расскажи о себе",
+        "zodiac_sign": "Знак зодиака",
+        "instagram": "Введи свой Instagram",
+        "district": "Укажи свой район",
+        "weight": "Введи свой вес",
+        "growth": "Введи свой рост",
+        "interests": "Чем ты увлекаешься"
+      },
+      "descriptions": {
+        "wishes": "Можно выбрать не более трех желаний",
+        "goals": "Можно выбрать не более двух целей"
+      },
+      "errors": {
+        "name": {
+          "too_short": "Имя должно содержать минимум 2 буквы",
+          "too_long": "Имя должно содержать не более 20 букв",
+          "not_cyrillic": "Имя должно состоять из букв кириллицы"
+        },
+        "age": {
+          "too_young": "Минимальный возраст для пользования сервисом - 18 лет",
+          "too_old": "Слишком большой возраст"
+        },
+        "about": {
+          "too_short": "Не менее 8 символов",
+          "too_long": "Не более 150 символов"
+        },
+        "growth": {
+          "incorrect_growth": "Некорректный рост"
+        },
+        "weight": {
+          "incorrect_weight": "Некорректный вес"
+        },
+        "goals": {
+          "required": "Выбери как минимум 1 цель"
+        },
+        "wishes": {
+          "required": "Выбери как минимум 1 желание"
+        },
+        "interests": {
+          "required": "Выбери как минимум 1 интерес"
+        },
+        "required": "Поле обязательно",
+        "radio_required": "Необходимо выбрать один из вариантов"
+      }
+    },
+    "verification": {
+      "title": "Верификация",
+      "description": "Для того, чтобы пройти верификацию тебе нужно прислать видео как на примере ниже:",
+      "instruction": "Загрузи свою фотографию, где видно лицо и палец вверх:",
+      "button_cancel": "Отмена",
+      "button_send": "Отправить",
+      "errors": {
+        "permissions_declined": {
+          "title": "Не удалось открыть галерею!",
+          "description": "Возможно нам не хватает прав"
+        }
+      }
+    },
+    "black_list": {
+      "toast_success_title": "Пользователь разблокирован",
+      "toast_success_description": "Теперь он сможет увидеть тебя или написать тебе",
+      "toast_fail_title": "Не удалось разблокировать пользователя",
+      "toast_fail_description": "Произошла ошибка",
+      "blocks": {
+        "description": "Заблокированные пользователи появятся здесь",
+        "empty_list": "Вы никого не блокировали"
+      }
+    },
+    "likes_info": {
+      "title": "Симпатии",
+      "likes_in_city": "Количество лайков в городе {{ city }}:  {{ likes }}",
+      "likes_overall": "Общее количество лайков:  {{ likes }}",
+      "button_close": "Закрыть",
+      "button_to_likes": "В симпатии"
+    },
+    "top_info": {
+      "title": "Место в топе",
+      "place_in_local_top": "Твое место в анкетах города {{ city }}:  {{ place }}",
+      "place_in_global_top": "Глобальный топ",
+      "button_close": "Закрыть",
+      "button_to_best_people": "Топ анкет"
+    },
+    "rating_info": {
+      "title": "Рейтинг доверия",
+      "rating": "Твой рейтинг доверия: {{ rating }}%",
+      "description": "Чем больше рейтинг доверия, тем больше пользователей будут обращать внимание на твою анкету. Также рейтинг влияет на доступ к некоторым функциям.",
+      "how_rating_is_calculated": "Рейтинг зависит от:",
+      "rating_descriptions": {
+        "photo": "+25% – добавить фотографию/видео в анкету",
+        "verified_profile": "+25% – пройти верификацию",
+        "additional_photos": "+10% – добавить дополнительные фотографии",
+        "instagram": "+5% – добавить Instagram",
+        "friends_invited": "+5% – пригласить 2-х друзей в сервис",
+        "likes": "+5% – получить 10 лайков от пользователей",
+        "description": "+5% – добавить описание к анкете",
+        "goals_or_wishes": "+5% – рассказать о своих желаниях или целях",
+        "weight_or_growth": "+5% – указать рост или вес к своей анкете",
+        "real_name": "+5% – указать своё настоящее имя",
+        "other": "+5 % - указать поля из \"Прочее\" - знак зодиака, доход, дети, условия проживания"
+      },
+      "button_close": "Закрыть"
+    },
+    "on_moderation": {
+      "title": "Анкета в процессе модерации",
+      "description": "По окончании модерации ты получишь уведомление и откроется доступ к анкете. Пожалуйста, подожди немного",
+      "suggestion": "А пока ты ждёшь, можешь ознакомиться с популярными вопросами и ответами на них",
+      "button_to_QA": "Перейти в Q/A"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+export { FavouriteIcon } from './favourite-icon';
+export { InstagramIcon } from './instagram-icon';
+export { PhoneIcon } from './phone-icon';
+export { WebIcon } from './web-icon';
+export { LocationIcon } from './location-icon';
+export { PeopleIcon } from './people-icon';
+export { TelegramIcon } from './telegram-icon';
+export { TimeIcon } from './time-icon';
+export { CheckinIcon } from './checkin-icon';

@@ -1,0 +1,16 @@
+{
+  "title": "Notifications",
+  "empty_list": "No notifications yet",
+  "date_format": "MM.dd.yyyy",
+  "sections": {
+    "all": "All",
+    "likes": "Likes"
+  },
+  "types": {
+    "new_like": "New like!",
+    "mutual_likes": "Mutual like!",
+    "moderation": "Moderation completed",
+    "subscription": "Subscription",
+    "limits": "Limits updated"
+  }
+}

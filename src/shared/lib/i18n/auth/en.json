@@ -1,0 +1,155 @@
+{
+  "skip": "Skip",
+  "next": "Next",
+  "home": {
+    "title": "It's Time to Get Closer",
+    "description": "Dive into events and happenings in cities",
+    "agreement": "By clicking 'Join,' you agree to the <0>privacy policy</0>",
+    "version": "\"{{ name }}\"\" {{ version }} ({{ bundle }})",
+    "phone_auth_form": {
+      "phone_number": {
+        "title": "Log in with Phone Number",
+        "refresh_captcha": "Refresh Image",
+        "enter_captcha": "Enter the numbers from the image",
+        "errors": {
+          "is_required": "This field is required",
+          "not_valid": "Invalid phone number",
+          "wrong_captcha": "The code doesn't match the image. Please try again"
+        }
+      },
+      "button_send_code": "Send Code"
+    },
+    "button_join": "Join",
+    "button_join_guest": "Explorer Mode",
+    "phone_confirmation_form": {
+      "title": "Phone Number Confirmation",
+      "description_call": "Enter the last four digits of the number that will call you at {{ phone_number }}",
+      "description_sms": "Enter the code we sent to {{ phone_number }}",
+      "change_phone_number": "Change Number",
+      "button_continue": "Continue",
+      "resend_code": "Resend Code",
+      "resend_code_timer": "Resend SMS code in {{ time }}",
+      "notifications": {
+        "error": {
+          "title": "Error",
+          "text": "The entered code is incorrect"
+        },
+        "code_resent": {
+          "title": "New Code Sent",
+          "text": "Check your messages"
+        }
+      }
+    },
+    "pin_code": {
+      "create_pin_code": {
+        "title": "Create a PIN Code",
+        "description": "This code will be used to log into the app",
+        "button": "Next"
+      },
+      "enter_pin_code": {
+        "title": "Enter PIN Code",
+        "description": "Enter the PIN code to log into your account",
+        "button": "Enter",
+        "error": "The entered PIN code is incorrect"
+      },
+      "confirm_pin_code": {
+        "title": "Confirm PIN Code",
+        "change_pin": "Change PIN Code",
+        "description": "Confirm the PIN code you entered earlier to complete authentication",
+        "button": "Confirm",
+        "error": "The PIN codes do not match, please try again"
+      },
+      "change_phone_number": "Change Number"
+    }
+  },
+  "create_profile": {
+    "intro": {
+      "row1": "Soul",
+      "row2": "Dating",
+      "row3": "Love",
+      "title": {
+        "part1": "It's the perfect time to find someone for your",
+        "highlight": "soul"
+      },
+      "subtitle": "Get the contact of someone you like on Telegram in one click and enjoy the conversation!",
+      "button": "Create profile",
+      "terms": {
+        "before": "By clicking “Create profile”, you agree to the",
+        "link": "Privacy Policy"
+      }
+    },
+    "form": {
+      "city": {
+        "modal_title": "Select city",
+        "placeholder": "Enter city, region or country"
+      }
+    },
+    "profile_registration": "Profile Registration",
+    "name": "Name",
+    "birthday_label": "Birthday",
+    "birthday": {
+      "day": "Day",
+      "month": "Month",
+      "year": "Year"
+    },
+    "city": "City",
+    "gender_label": "Gender",
+    "gender": {
+      "male": "Male",
+      "female": "Female"
+    },
+    "height": "Height",
+    "height_prompt": "What is your height?",
+    "instagram": "Instagram",
+    "instagram_prompt": "Enter your username to increase interest in your profile",
+    "wishes": "Wishes",
+    "photos": {
+      "title": "Your photos",
+      "subtitle": "Minimum 2 photos",
+      "warning": "Photos are moderated — upload a clear real photo of yourself, otherwise it won't be approved",
+      "hint": "Profiles with three or more photos get more likes"
+    },
+    "photo": "Photo",
+    "skip": "Skip",
+    "continue": "Continue",
+    "complete_registration": "Complete Registration",
+    "registration_error": "Registration Error",
+    "registration_error_message": "Something went wrong. Please try again.",
+    "telegram_username": "Telegram Username",
+    "set_username": "Before proceeding, please set your username in Telegram and return here",
+    "validation": {
+      "name": {
+        "required": "This field is required",
+        "min": "Name must be at least 2 characters long",
+        "max": "No more than 20 characters",
+        "invalid": "Only latin or cyrillic symbols are acceptable"
+      },
+      "birthday": {
+        "required": "Enter your date of birth",
+        "invalidDay": "Invalid day",
+        "invalidMonth": "Invalid month",
+        "invalidYear": "Invalid year",
+        "tooOld": "Age limit — no older than 60",
+        "tooYoung": "You must be at least 18 years old",
+        "invalidFullDate": "Invalid date of birth"
+      },
+      "city": {
+        "required": "This field is required"
+      },
+      "growth": {
+        "required": "Please specify your height"
+      },
+      "interests": {
+        "required": "Select at least two interests"
+      },
+      "wishes": {
+        "required": "Specify at least one wish"
+      },
+      "photos": {
+        "invalidType": "Invalid file format",
+        "min": "At least 2 photos required",
+        "required": "Add at least 2 photos"
+      }
+    }
+  }
+}
